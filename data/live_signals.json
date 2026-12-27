@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-27T11:16:53-03:00",
-  "source": "github-actions",
+  "collected_at": "2026-12-27T15:34:36-03:00",
+  "source": "antigravity",
   "openrouter": {
     "ok": true,
     "free_count": 18,
@@ -33,10 +33,10 @@
     "ok": true,
     "active_free_games": [
       {
-        "title": "UNBEATABLE",
-        "end_at": "2026-12-27T13:00:00-03:00",
+        "title": "Monument Valley 3",
+        "end_at": "2026-12-28T13:00:00-03:00",
         "url": "https://store.epicgames.com/pt-BR/free-games",
-        "slug": "unbeatable-e0ea49"
+        "slug": "monument-valley-3-e8f642"
       }
     ]
   },

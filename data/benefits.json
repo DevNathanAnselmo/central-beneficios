@@ -3,36 +3,41 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-27T11:16:00-03:00",
-    "total_verified": 18,
-    "notes": "Auditoria completa aplicada em 27/12/2026: corrigidos 2 links 404 (Kaggle e SambaNova), trocados 7 links raiz por páginas oficiais diretas, confirmada disponibilidade no Brasil para 10 serviços (incluindo exigência de CPF na Oracle Cloud e SMS no Kaggle), adicionado coletor ao vivo (OpenRouter: 18 grátis, Kilo: 20 grátis, Epic: UNBEATABLE)."
+    "last_patrol_at": "2026-12-27T15:34:36-03:00",
+    "total_verified": 21,
+    "notes": "Patrulha da tarde (27/12/2026): UNBEATABLE arquivado após encerrar às 13:00; incluído Monument Valley 3 na Epic Games Store (grátis até 28/12 13:00), promoção oficial Claude Holiday 2026 (uso 2x), Claude for Open Source (6 meses de Claude Ultra) e Cloudflare Pages Free; coleta ao vivo confirmada (OpenRouter: 18 modelos grátis, Kilo: 20 modelos grátis, 0 links quebrados)."
   },
   "benefits": [
     {
-      "id": "epic-unbeatable-dez2026",
-      "name": "UNBEATABLE grátis na Epic Games Store",
+      "id": "epic-monument-valley-3-dez2026",
+      "name": "Monument Valley 3 grátis na Epic Games Store",
       "provider": "Epic Games Store",
       "category": "software-licenca",
       "tier": "S",
-      "tier_reason": "Jogo pago resgatado para sempre em menos de 24h, sem cartão e sem renovação automática.",
+      "tier_reason": "Jogo pago resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
       "status": "expirando",
-      "is_new_today": false,
+      "is_new_today": true,
       "in_collection": false,
-      "benefit_summary": "Resgate definitivo do jogo de ritmo e aventura UNBEATABLE (D-CELL Games) durante a janela misteriosa de 24 horas de Natal.",
-      "verified_value": "US$ 27,99 (grátis por 24h)",
-      "expires_at": "2026-12-27T13:00:00-03:00",
-      "expires_label": "Até 27/12/2026 13:00 (Brasília)",
-      "conditions": "Janela final: o próximo jogo misterioso libera hoje (27/12/2026) às 13:00 (Brasília). Precisa resgatar antes desse horário para manter para sempre na biblioteca.",
-      "official_url": "https://store.epicgames.com/pt-BR/free-games",
+      "benefit_summary": "Resgate definitivo do jogo de quebra-cabeça Monument Valley 3 na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
+      "verified_value": "US$ 14,99 (grátis por 24h)",
+      "expires_at": "2026-12-28T13:00:00-03:00",
+      "expires_label": "Até 28/12/2026 13:00 (Brasília)",
+      "conditions": "Precisa resgatar antes de 28/12/2026 às 13:00 (Brasília) para manter para sempre na biblioteca.",
+      "official_url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
       "sources": [
         {
-          "title": "Epic Games Store — Página oficial",
+          "title": "Epic Games Store — Monument Valley 3",
+          "url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
+          "type": "oficial"
+        },
+        {
+          "title": "Epic Games Store — Jogos Grátis (Brasil)",
           "url": "https://store.epicgames.com/pt-BR/free-games",
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:16:00-03:00",
-      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "first_seen_at": "2026-12-27T15:34:36-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
@@ -115,7 +120,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:16:00-03:00",
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -152,7 +157,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -209,6 +214,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "cloudflare-pages-free",
+      "name": "Cloudflare Pages (Plano Free)",
+      "provider": "Cloudflare",
+      "category": "hospedagem-dominio",
+      "tier": "A",
+      "tier_reason": "Hospedagem estática e Functions permanente sem cartão, com 500 builds/mês e até 100 domínios próprios por projeto.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Hospedagem gratuita na rede global da Cloudflare com 500 builds/mês, 1 build simultâneo, até 20.000 arquivos (25 MiB por arquivo) e até 100 domínios customizados por projeto.",
+      "verified_value": "US$ 0 · 500 builds/mês · 100 domínios/projeto",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal de builds)",
+      "conditions": "Timeout de 20 minutos por build; Pages Functions compartilham a cota do plano Workers Free. Retenção de deployments de 30 dias (mantendo sempre os 100 mais recentes e o de produção).",
+      "official_url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "sources": [
+        {
+          "title": "Cloudflare Docs — Pages Limits",
+          "url": "https://developers.cloudflare.com/pages/platform/limits/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "first_seen_at": "2026-12-27T15:34:36-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "cloudflare-workers-ai-free",
       "name": "Cloudflare Workers AI (Free Tier)",
       "provider": "Cloudflare",
@@ -231,7 +273,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:16:00-03:00",
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -342,7 +384,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:16:00-03:00",
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -421,7 +463,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:16:00-03:00",
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -458,7 +500,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -547,6 +589,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "claude-holiday-2026-2x-usage",
+      "name": "Claude Pro/Max/Ultra — Promoção de Fim de Ano (Uso 2x)",
+      "provider": "Anthropic",
+      "category": "assinaturas-ia",
+      "tier": "B",
+      "tier_reason": "Dobra na prática os limites de 5 horas e semanais (consumo conta pela metade) na web, desktop, celular e Claude Code, mas exige plano pago e conta criada antes de 21/12/2026.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Multiplicador automático de 2x nos limites de uso (cada interação conta metade para o limite de 5h e semanal) em Claude Pro, Max, Ultra, Team e Enterprise por assento.",
+      "verified_value": "2x limites de uso (sem desconto na mensalidade)",
+      "expires_at": "2027-01-03T21:00:00-03:00",
+      "expires_label": "Até 03/01/2027 21:00 (Brasília)",
+      "conditions": "Válido apenas para contas pessoais criadas antes de 21/12/2026 às 15:00 (Brasília), mesmo assinando durante a promoção. Plano Free e API ficam de fora. O reset manual extra expirou em 24/12/2026. Não há cupom de desconto nem mês grátis.",
+      "official_url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "sources": [
+        {
+          "title": "Claude Help Center — Holiday 2026 usage promotion",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "first_seen_at": "2026-12-27T15:34:36-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "cerebras-inference-trial",
       "name": "Cerebras Inference (Crédito trial)",
       "provider": "Cerebras",
@@ -578,6 +657,48 @@
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "sim",
         "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "claude-for-open-source-ultra",
+      "name": "Claude for Open Source — 6 meses de Claude Ultra grátis",
+      "provider": "Anthropic",
+      "category": "assinaturas-ia",
+      "tier": "B",
+      "tier_reason": "Valor altíssimo (6 meses de Claude Ultra sem custo e sem cobrança automática para contas grátis), mas exige critérios altos de contribuição open source e aprovação manual.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "6 meses gratuitos de Claude Ultra para mantenedores de pacotes, core contributors e contribuidores ativos de projetos open source aprovados na inscrição.",
+      "verified_value": "6 meses grátis de Claude Ultra",
+      "expires_at": null,
+      "expires_label": "Programa contínuo (6 meses após aprovação)",
+      "conditions": "Exige aprovação manual: manter pacotes com >=500 repos dependentes ou >=200 mil downloads/mês, ser committer oficial de projeto reconhecido, ter >=100 PRs aceitos em repos de terceiros nos últimos 12 meses ou OpenSSF >=0.4. Ao final dos 6 meses, contas grátis voltam ao plano Free sem cobrança (planos pagos anteriores retomam a assinatura).",
+      "official_url": "https://claude.com/contact-sales/claude-for-oss",
+      "sources": [
+        {
+          "title": "Anthropic — Claude for Open Source",
+          "url": "https://claude.com/contact-sales/claude-for-oss",
+          "type": "oficial"
+        },
+        {
+          "title": "Anthropic — Termos do Claude for Open Source",
+          "url": "https://www.anthropic.com/claude-for-oss-terms",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "first_seen_at": "2026-12-27T15:34:36-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
         "privacy_note": null
       },
       "redeemed_at": null,
@@ -695,6 +816,43 @@
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": "Entradas e saídas em modelos gratuitos podem ser usadas para avaliação ou treinamento pela plataforma."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "epic-unbeatable-dez2026",
+      "name": "UNBEATABLE grátis na Epic Games Store",
+      "provider": "Epic Games Store",
+      "category": "software-licenca",
+      "tier": "S",
+      "tier_reason": "Jogo pago resgatado para sempre em menos de 24h, sem cartão e sem renovação automática.",
+      "status": "arquivado",
+      "is_new_today": false,
+      "in_collection": false,
+      "benefit_summary": "Resgate definitivo do jogo de ritmo e aventura UNBEATABLE (D-CELL Games) durante a janela misteriosa de 24 horas de Natal.",
+      "verified_value": "US$ 27,99 (grátis por 24h)",
+      "expires_at": "2026-12-27T13:00:00-03:00",
+      "expires_label": "Até 27/12/2026 13:00 (Brasília)",
+      "conditions": "Janela final: o próximo jogo misterioso libera hoje (27/12/2026) às 13:00 (Brasília). Precisa resgatar antes desse horário para manter para sempre na biblioteca.",
+      "official_url": "https://store.epicgames.com/pt-BR/free-games",
+      "sources": [
+        {
+          "title": "Epic Games Store — Página oficial",
+          "url": "https://store.epicgames.com/pt-BR/free-games",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
       },
       "redeemed_at": null,
       "renewal_alert_at": null
