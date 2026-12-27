@@ -3,9 +3,9 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-27T11:03:00-03:00",
+    "last_patrol_at": "2026-12-27T11:16:00-03:00",
     "total_verified": 18,
-    "notes": "Patrulha de teste real executada em 27/12/2026 às 11:03 (Brasília). Adicionados Z.AI (GLM-4.5/4.7-Flash grátis), Kilo Gateway (kilo-auto/free), Modal Starter (US$ 30/mês GPU/CPU) e Lightning AI Studios. DeepSeek API oficial descartado como grátis permanente (opera em pré-pago). GitHub Models continua descontinuado (30/07/2026). Mistral API Free Mode continua exigindo pagamento (HTTP 402)."
+    "notes": "Auditoria completa aplicada em 27/12/2026: corrigidos 2 links 404 (Kaggle e SambaNova), trocados 7 links raiz por páginas oficiais diretas, confirmada disponibilidade no Brasil para 10 serviços (incluindo exigência de CPF na Oracle Cloud e SMS no Kaggle), adicionado coletor ao vivo (OpenRouter: 18 grátis, Kilo: 20 grátis, Epic: UNBEATABLE)."
   },
   "benefits": [
     {
@@ -23,15 +23,15 @@
       "expires_at": "2026-12-27T13:00:00-03:00",
       "expires_label": "Até 27/12/2026 13:00 (Brasília)",
       "conditions": "Janela final: o próximo jogo misterioso libera hoje (27/12/2026) às 13:00 (Brasília). Precisa resgatar antes desse horário para manter para sempre na biblioteca.",
-      "official_url": "https://store.epicgames.com",
+      "official_url": "https://store.epicgames.com/pt-BR/free-games",
       "sources": [
         {
           "title": "Epic Games Store — Página oficial",
-          "url": "https://store.epicgames.com",
+          "url": "https://store.epicgames.com/pt-BR/free-games",
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -60,11 +60,11 @@
       "expires_at": "2027-01-01T14:00:00-03:00",
       "expires_label": "Até 01/01/2027 14:00 (Brasília)",
       "conditions": "Após 01/01/2027 às 14:00 (Brasília) não há plano grátis permanente: planos pagos começam em US$ 20/mês ou créditos a partir de US$ 10.",
-      "official_url": "https://sybil.com",
+      "official_url": "https://sybil.com/pricing",
       "sources": [
         {
           "title": "Sybil — Portal oficial",
-          "url": "https://sybil.com",
+          "url": "https://sybil.com/pricing",
           "type": "oficial"
         },
         {
@@ -73,7 +73,7 @@
           "type": "comunidade"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "media",
       "alerts": {
@@ -102,11 +102,11 @@
       "expires_at": null,
       "expires_label": "Permanente (reset diário 00:00 PT)",
       "conditions": "Limites aplicados por projeto; ao atingir o teto, retorna HTTP 429 sem cobrar. Modelos de ponta pagos ficam fora do nível gratuito.",
-      "official_url": "https://aistudio.google.com",
+      "official_url": "https://aistudio.google.com/docs/pricing",
       "sources": [
         {
           "title": "Google AI Studio / Gemini API pricing & rate limits",
-          "url": "https://ai.google.dev/gemini-api/docs/pricing",
+          "url": "https://aistudio.google.com/docs/pricing",
           "type": "oficial"
         },
         {
@@ -115,7 +115,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -181,11 +181,11 @@
       "expires_at": null,
       "expires_label": "Permanente (sujeito a limite da plataforma)",
       "conditions": "Modelos mais novos (ex.: GLM-5.3-Flash) são pagos por uso. Limites exatos de RPM/TPM, uso no Brasil e exigência de cartão não foram explicitamente detalhados na tabela pública.",
-      "official_url": "https://z.ai",
+      "official_url": "https://docs.z.ai/guides/overview/pricing",
       "sources": [
         {
           "title": "Z.AI — Documentação oficial de preços",
-          "url": "https://z.ai",
+          "url": "https://docs.z.ai/guides/overview/pricing",
           "type": "oficial"
         },
         {
@@ -194,7 +194,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -231,14 +231,14 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
         "auto_renew": "nao",
         "requires_id_kyc": "nao_verificado",
-        "works_in_brazil": "nao_verificado",
+        "works_in_brazil": "sim",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -268,14 +268,14 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
         "auto_renew": "nao",
         "requires_id_kyc": "nao",
-        "works_in_brazil": "nao_verificado",
+        "works_in_brazil": "sim",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -296,23 +296,23 @@
       "verified_value": "30h/semana (sessões de até 12h)",
       "expires_at": null,
       "expires_label": "Permanente (reset sábado 00:00 UTC)",
-      "conditions": "Cota visível em tempo real nas configurações da conta; pode variar para cima dependendo da demanda da plataforma.",
-      "official_url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+      "conditions": "Exige verificação obrigatória por SMS (+55 no Brasil) para liberar todos os recursos e competições. Cota semanal visível em tempo real nas configurações da conta.",
+      "official_url": "https://www.kaggle.com/docs/notebooks",
       "sources": [
         {
           "title": "Kaggle Docs — Efficient GPU Usage",
-          "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+          "url": "https://www.kaggle.com/docs/notebooks",
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
         "auto_renew": "nao",
-        "requires_id_kyc": "nao_verificado",
-        "works_in_brazil": "nao_verificado",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -334,15 +334,15 @@
       "expires_at": null,
       "expires_label": "Permanente (modelos variam)",
       "conditions": "Não exige cartão nem chave externa. Você também pode filtrar por 'free' no seletor ou consultar https://ai-gateway.kilo.ai/api/v1/models.",
-      "official_url": "https://kilo.ai",
+      "official_url": "https://kilo.ai/docs/gateway",
       "sources": [
         {
           "title": "Kilo AI — Documentação do Auto Free",
-          "url": "https://kilo.ai",
+          "url": "https://kilo.ai/docs/gateway",
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -408,11 +408,11 @@
       "expires_at": null,
       "expires_label": "Permanente (sujeito a limite RPM)",
       "conditions": "Exige conta gratuita no NVIDIA Developer Program. Uso apenas para desenvolvimento, testes e protótipos (não comercial/produção).",
-      "official_url": "https://build.nvidia.com",
+      "official_url": "https://build.nvidia.com/explore/discover",
       "sources": [
         {
           "title": "NVIDIA Build — Catálogo de APIs NIM",
-          "url": "https://build.nvidia.com",
+          "url": "https://build.nvidia.com/explore/discover",
           "type": "oficial"
         },
         {
@@ -421,7 +421,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -486,7 +486,7 @@
       "verified_value": "2 OCPUs + 12 GB RAM (atualizado 2026)",
       "expires_at": null,
       "expires_label": "Permanente (limite mensal)",
-      "conditions": "Atenção: limite antigo de 4 OCPUs / 24 GB foi reduzido em 2026. Precisa criar na região principal (home region) e é comum ver falta de capacidade.",
+      "conditions": "Exige CPF + cartão válido (apenas retenção temporária KYC) no Brasil. Limite antigo de 4 OCPUs / 24 GB caiu em 2026 para 2 OCPUs / 12 GB. Comum ver falta de capacidade na home region.",
       "official_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
       "sources": [
         {
@@ -495,14 +495,14 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "sim",
         "auto_renew": "nao",
-        "requires_id_kyc": "nao_verificado",
-        "works_in_brazil": "nao_verificado",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -524,22 +524,22 @@
       "expires_at": null,
       "expires_label": "Permanente (reset diário)",
       "conditions": "Ao bater RPM, RPD ou TPD (o que vier primeiro), retorna erro de limite. Modelos preview podem mudar sem aviso.",
-      "official_url": "https://docs.sambanova.ai/cloud/docs/get-started/rate-limits",
+      "official_url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
       "sources": [
         {
           "title": "SambaNova Cloud Docs — Rate Limits",
-          "url": "https://docs.sambanova.ai/cloud/docs/get-started/rate-limits",
+          "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
         "auto_renew": "nao",
         "requires_id_kyc": "nao_verificado",
-        "works_in_brazil": "nao_verificado",
+        "works_in_brazil": "sim",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -561,22 +561,22 @@
       "expires_at": null,
       "expires_label": "30 dias após ativar a conta",
       "conditions": "Exige cadastrar método de pagamento para verificação. Não existe cota diária gratuita permanente após o crédito acabar.",
-      "official_url": "https://inference-docs.cerebras.ai",
+      "official_url": "https://www.cerebras.ai/pricing",
       "sources": [
         {
           "title": "Cerebras Inference — Documentação oficial",
-          "url": "https://inference-docs.cerebras.ai",
+          "url": "https://www.cerebras.ai/pricing",
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "sim",
         "auto_renew": "nao_verificado",
         "requires_id_kyc": "nao_verificado",
-        "works_in_brazil": "nao_verificado",
+        "works_in_brazil": "sim",
         "new_user_only": "sim",
         "privacy_note": null
       },
@@ -606,14 +606,14 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
         "auto_renew": "nao",
-        "requires_id_kyc": "nao_verificado",
-        "works_in_brazil": "nao_verificado",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
         "new_user_only": "nao",
         "privacy_note": null
       },

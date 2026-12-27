@@ -353,6 +353,14 @@ def main() -> int:
         }
         atomic_write_json(args.path, updated_payload)
 
+    warnings: list[str] = []
+    for item in normalized:
+        if item["status"] == "arquivado":
+            continue
+        parsed = urlparse(item["official_url"])
+        if parsed.path in ("", "/"):
+            warnings.append(f"URL genérica (raiz): {item['id']} -> {item['official_url']}")
+
     print(f"OK: {len(normalized)} benefício(s) válidos em {args.path.name}")
     if any(changes.values()):
         print(
@@ -360,6 +368,10 @@ def main() -> int:
             f"arquivados={len(changes['auto_archived'])}, "
             f"marcados expirando={len(changes['auto_expiring'])}"
         )
+    if warnings:
+        print(f"Avisos ({len(warnings)}):")
+        for w in warnings:
+            print(f"  - {w}")
 
     if args.summary:
         print(json.dumps(build_summary(normalized, now_br), ensure_ascii=False, indent=2))

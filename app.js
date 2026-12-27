@@ -52,6 +52,10 @@
     renewName: document.getElementById("renew-dialog-name"),
     renewDateInput: document.getElementById("renew-date-input"),
     renewCancelBtn: document.getElementById("btn-renew-cancel"),
+    btnHistory: document.getElementById("btn-history"),
+    historyDialog: document.getElementById("history-dialog"),
+    historyList: document.getElementById("history-list"),
+    btnHistoryClose: document.getElementById("btn-history-close"),
     btnBackup: document.getElementById("btn-backup"),
     backupDialog: document.getElementById("backup-dialog"),
     btnExportState: document.getElementById("btn-export-state"),
@@ -99,7 +103,7 @@
   }
 
   function isSaved(item) {
-    return state.userState.savedIds.includes(item.id) || Boolean(item.in_collection && !state.userState.savedIds.includes(`!${item.id}`));
+    return state.userState.savedIds.includes(item.id);
   }
 
   function isRedeemed(item) {
@@ -453,6 +457,20 @@
       return;
     }
 
+    if (state.activeTab === "hoje") {
+      const todayItems = filtered.filter((item) => Boolean(item.is_new_today));
+      const olderItems = filtered.filter((item) => !item.is_new_today);
+      if (todayItems.length > 0 && olderItems.length > 0) {
+        els.cardsGrid.innerHTML = [
+          `<h2 class="grid-section-heading">Novos hoje (${todayItems.length})</h2>`,
+          ...todayItems.map((item) => renderCard(item, nowMs)),
+          `<h2 class="grid-section-heading">Ativos anteriores (${olderItems.length})</h2>`,
+          ...olderItems.map((item) => renderCard(item, nowMs))
+        ].join("");
+        return;
+      }
+    }
+
     els.cardsGrid.innerHTML = filtered.map((item) => renderCard(item, nowMs)).join("");
   }
 
@@ -613,6 +631,14 @@
       els.renewDialog.close();
     });
 
+    els.btnHistory.addEventListener("click", () => {
+      openHistoryModal();
+    });
+
+    els.btnHistoryClose.addEventListener("click", () => {
+      els.historyDialog.close();
+    });
+
     els.btnBackup.addEventListener("click", () => {
       els.backupStatus.textContent = "";
       if (typeof els.backupDialog.showModal === "function") {
@@ -661,6 +687,38 @@
       reader.readAsText(file);
       event.target.value = "";
     });
+  }
+
+  async function openHistoryModal() {
+    els.historyList.innerHTML = `<li class="history-item"><p class="history-summary">Carregando histórico…</p></li>`;
+    if (typeof els.historyDialog.showModal === "function") {
+      els.historyDialog.showModal();
+    }
+    try {
+      const resp = await fetch(`./data/patrol_log.json?t=${Date.now()}`, { cache: "no-store" });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const payload = await resp.json();
+      const runs = Array.isArray(payload.runs) ? payload.runs : [];
+      if (runs.length === 0) {
+        els.historyList.innerHTML = `<li class="history-item"><p class="history-summary">Nenhuma execução registrada ainda.</p></li>`;
+        return;
+      }
+      els.historyList.innerHTML = runs
+        .slice(0, 12)
+        .map((run) => {
+          const sourceLabel = run.source === "github-actions" ? "GitHub Actions" : run.source === "antigravity" ? "Antigravity" : String(run.source || "manual");
+          return `<li class="history-item">
+            <div class="history-top">
+              <span>${escapeHtml(formatDateBR(run.at))}</span>
+              <span>${escapeHtml(sourceLabel)}</span>
+            </div>
+            <p class="history-summary">${escapeHtml(run.summary || "")}</p>
+          </li>`;
+        })
+        .join("");
+    } catch (_) {
+      els.historyList.innerHTML = `<li class="history-item"><p class="history-summary">Histórico ainda indisponível.</p></li>`;
+    }
   }
 
   async function loadCatalog() {

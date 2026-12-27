@@ -1,0 +1,80 @@
+{
+  "collected_at": "2026-12-27T11:16:13-03:00",
+  "source": "antigravity",
+  "openrouter": {
+    "ok": true,
+    "free_count": 18,
+    "sample": [
+      "google/gemma-4-26b-a4b-it:free",
+      "google/gemma-4-31b-it:free",
+      "google/lyria-3-clip-preview",
+      "google/lyria-3-pro-preview",
+      "google/lyria-4",
+      "liquid/lfm-3-1.7b:free",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free"
+    ]
+  },
+  "kilo": {
+    "ok": true,
+    "free_count": 20,
+    "sample": [
+      "google/lyria-3-clip-preview",
+      "google/lyria-3-pro-preview",
+      "google/lyria-4",
+      "kilo-auto/free",
+      "liquid/lfm-3-1.7b:free",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "nvidia/nemotron-3.5-lightning:free"
+    ]
+  },
+  "epic": {
+    "ok": true,
+    "active_free_games": [
+      {
+        "title": "UNBEATABLE",
+        "end_at": "2026-12-27T13:00:00-03:00",
+        "url": "https://store.epicgames.com/pt-BR/free-games",
+        "slug": "unbeatable-e0ea49"
+      }
+    ]
+  },
+  "github_free_llm": {
+    "ok": true,
+    "recent_commits": [
+      {
+        "repo": "open-free-llm-api/awesome-freellm-apis",
+        "sha": "d072eed",
+        "date": "2026-12-27T10:37:58Z",
+        "message": "chore: sync README from freellm.net data [skip ci]"
+      },
+      {
+        "repo": "open-free-llm-api/awesome-freellm-apis",
+        "sha": "a06f7be",
+        "date": "2026-12-26T10:29:31Z",
+        "message": "chore: sync README from freellm.net data [skip ci]"
+      },
+      {
+        "repo": "open-free-llm-api/awesome-freellm-apis",
+        "sha": "f4ab264",
+        "date": "2026-12-25T17:25:39Z",
+        "message": "fix(links): remove trailing slashes from leaf freellm.net URLs"
+      }
+    ]
+  },
+  "links": {
+    "ok": true,
+    "checked": 18,
+    "ok_count": 17,
+    "broken": [],
+    "blocked": [
+      {
+        "id": "epic-unbeatable-dez2026",
+        "url": "https://store.epicgames.com/pt-BR/free-games",
+        "status": 403,
+        "state": "blocked"
+      }
+    ]
+  }
+}

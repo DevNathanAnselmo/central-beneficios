@@ -1,0 +1,47 @@
+name: Central de Benefícios — Guardião 3x/dia
+
+on:
+  schedule:
+    # 08:05, 14:05 e 20:05 em Brasília (America/Sao_Paulo, UTC-3)
+    - cron: "5 11,17,23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patrol-guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect live official signals and check links
+        run: python scripts/patrol_collector.py --save --source-label github-actions
+
+      - name: Validate and normalize catalog
+        run: python scripts/validate_catalog.py --fix --summary
+
+      - name: Send selective Telegram alerts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/send_telegram.py
+
+      - name: Commit and push updated data
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/benefits.json data/alert_history.json data/live_signals.json data/patrol_log.json
+            git commit -m "chore(bot): atualizar sinais e checagem automatica"
+            git push
+          else
+            echo "Sem mudancas em data/."
+          fi
