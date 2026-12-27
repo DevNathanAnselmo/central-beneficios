@@ -1,6 +1,17 @@
 {
   "runs": [
     {
+      "at": "2026-12-27T11:16:53-03:00",
+      "source": "github-actions",
+      "summary": "OpenRouter: 18 modelos grátis · Kilo: 20 modelos grátis · Epic: UNBEATABLE · Links: 17/18 OK (0 quebrados)",
+      "broken_links": 0,
+      "openrouter_free": 18,
+      "kilo_free": 20,
+      "epic_games": [
+        "UNBEATABLE"
+      ]
+    },
+    {
       "at": "2026-12-27T11:16:13-03:00",
       "source": "antigravity",
       "summary": "OpenRouter: 18 modelos grátis · Kilo: 20 modelos grátis · Epic: UNBEATABLE · Links: 17/18 OK (0 quebrados)",

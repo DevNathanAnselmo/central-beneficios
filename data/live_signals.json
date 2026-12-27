@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-27T11:16:13-03:00",
-  "source": "antigravity",
+  "collected_at": "2026-12-27T11:16:53-03:00",
+  "source": "github-actions",
   "openrouter": {
     "ok": true,
     "free_count": 18,
