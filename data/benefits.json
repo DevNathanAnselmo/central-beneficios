@@ -3,9 +3,9 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-26T21:45:00-03:00",
-    "total_verified": 14,
-    "notes": "Primeira patrulha verificada em português, inglês e chinês. GitHub Models foi excluído (descontinuado oficialmente em 30/07/2026). Mistral API Free Mode foi excluído (retorna HTTP 402 sem método de pagamento)."
+    "last_patrol_at": "2026-12-27T11:03:00-03:00",
+    "total_verified": 18,
+    "notes": "Patrulha de teste real executada em 27/12/2026 às 11:03 (Brasília). Adicionados Z.AI (GLM-4.5/4.7-Flash grátis), Kilo Gateway (kilo-auto/free), Modal Starter (US$ 30/mês GPU/CPU) e Lightning AI Studios. DeepSeek API oficial descartado como grátis permanente (opera em pré-pago). GitHub Models continua descontinuado (30/07/2026). Mistral API Free Mode continua exigindo pagamento (HTTP 402)."
   },
   "benefits": [
     {
@@ -16,13 +16,13 @@
       "tier": "S",
       "tier_reason": "Jogo pago resgatado para sempre em menos de 24h, sem cartão e sem renovação automática.",
       "status": "expirando",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Resgate definitivo do jogo de ritmo e aventura UNBEATABLE (D-CELL Games) durante a janela misteriosa de 24 horas de Natal.",
       "verified_value": "US$ 27,99 (grátis por 24h)",
       "expires_at": "2026-12-27T13:00:00-03:00",
       "expires_label": "Até 27/12/2026 13:00 (Brasília)",
-      "conditions": "Precisa resgatar dentro da janela de 24h para manter permanentemente na biblioteca da conta Epic.",
+      "conditions": "Janela final: o próximo jogo misterioso libera hoje (27/12/2026) às 13:00 (Brasília). Precisa resgatar antes desse horário para manter para sempre na biblioteca.",
       "official_url": "https://store.epicgames.com",
       "sources": [
         {
@@ -31,7 +31,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -53,7 +53,7 @@
       "tier": "S",
       "tier_reason": "Volume raro de 108+ modelos open source em chat e API compatível com OpenAI sem cobrança automática no fim do período.",
       "status": "expirando",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Acesso gratuito em chat e API (https://api.hub.sybil.com/v1) ao catálogo de 108+ modelos open source (DeepSeek, Qwen, GLM, MiniMax, gpt-oss).",
       "verified_value": "108+ modelos liberados grátis até o fim da promo",
@@ -95,7 +95,7 @@
       "tier": "S",
       "tier_reason": "Grátis permanente, oficialmente liberado no Brasil, sem cartão e sem risco de cobrança automática.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Acesso gratuito a modelos selecionados da família Gemini (Flash / Flash-Lite) com limites independentes por modelo (RPM, TPM e RPD).",
       "verified_value": "US$ 0 (cotas variam por modelo no painel)",
@@ -115,7 +115,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -137,7 +137,7 @@
       "tier": "S",
       "tier_reason": "Velocidade muito alta, sem cartão, suporta Brasil e inclui modelos de chat e transcrição Whisper.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Acesso gratuito a modelos open-weight (como gpt-oss-20b, gpt-oss-120b e Qwen) e áudio Whisper com limites por organização.",
       "verified_value": "10–30 RPM · 100–1.000 RPD · 8K TPM · 200K TPD",
@@ -152,7 +152,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -167,6 +167,48 @@
       "renewal_alert_at": null
     },
     {
+      "id": "zai-glm-flash-free",
+      "name": "Z.AI (Zhipu) — GLM-4.5-Flash e GLM-4.7-Flash",
+      "provider": "Z.AI / Zhipu AI",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "Dois modelos Flash modernos com entrada e saída a US$ 0/1M tokens na API oficial, sem prazo de expiração anunciado.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Modelos GLM-4.5-Flash e GLM-4.7-Flash listados a US$ 0 para entrada, entrada em cache e saída por 1 milhão de tokens na API internacional da Z.AI.",
+      "verified_value": "US$ 0 / 1M tokens (entrada e saída)",
+      "expires_at": null,
+      "expires_label": "Permanente (sujeito a limite da plataforma)",
+      "conditions": "Modelos mais novos (ex.: GLM-5.3-Flash) são pagos por uso. Limites exatos de RPM/TPM, uso no Brasil e exigência de cartão não foram explicitamente detalhados na tabela pública.",
+      "official_url": "https://z.ai",
+      "sources": [
+        {
+          "title": "Z.AI — Documentação oficial de preços",
+          "url": "https://z.ai",
+          "type": "oficial"
+        },
+        {
+          "title": "BigModel (China Mainland) — Plataforma oficial",
+          "url": "https://open.bigmodel.cn",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "first_seen_at": "2026-12-27T11:03:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "cloudflare-workers-ai-free",
       "name": "Cloudflare Workers AI (Free Tier)",
       "provider": "Cloudflare",
@@ -174,7 +216,7 @@
       "tier": "A",
       "tier_reason": "Cota diária confiável e permanente (10.000 Neurons/dia) sem cobrança surpresa no plano Workers Free.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "10.000 Neurons por dia inclusos para rodar inferência de LLMs, embeddings e modelos de visão/áudio na rede global da Cloudflare.",
       "verified_value": "10.000 Neurons/dia (reset 00:00 UTC)",
@@ -211,7 +253,7 @@
       "tier": "A",
       "tier_reason": "Assinatura real grátis sem cartão direto no editor, com limite de 2.000 completions/mês e seleção automática de modelo.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Plano gratuito individual com 2.000 completions de código por mês e uso limitado de chat e agentes dentro do editor.",
       "verified_value": "US$ 0 · 2.000 completions/mês",
@@ -248,7 +290,7 @@
       "tier": "A",
       "tier_reason": "Cota previsível e documentada de 30h semanais com NVIDIA T4 x2 sem cartão de crédito.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Acesso semanal a aceleradores de GPU gratuitos (como NVIDIA T4 x2) para notebooks interativos ou em lote.",
       "verified_value": "30h/semana (sessões de até 12h)",
@@ -278,6 +320,80 @@
       "renewal_alert_at": null
     },
     {
+      "id": "kilo-auto-free",
+      "name": "Kilo Gateway — kilo-auto/free",
+      "provider": "Kilo AI",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Funciona sem chave de API externa e sem cartão para agentes e tarefas de código, com ressalva importante de privacidade.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Roteador gratuito (kilo-auto/free) que direciona requisições para um conjunto rotativo de modelos grátis na extensão (VS Code/JetBrains), CLI e API Gateway.",
+      "verified_value": "US$ 0 (catálogo rotativo de modelos grátis)",
+      "expires_at": null,
+      "expires_label": "Permanente (modelos variam)",
+      "conditions": "Não exige cartão nem chave externa. Você também pode filtrar por 'free' no seletor ou consultar https://ai-gateway.kilo.ai/api/v1/models.",
+      "official_url": "https://kilo.ai",
+      "sources": [
+        {
+          "title": "Kilo AI — Documentação do Auto Free",
+          "url": "https://kilo.ai",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "first_seen_at": "2026-12-27T11:03:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "Prompts e respostas podem ser registrados e usados por provedores terceiros (ex.: endpoints gratuitos de parceiros) para melhorar serviços. Não envie dados pessoais ou segredos."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "modal-starter-gpu-credits",
+      "name": "Modal Starter — US$ 30/mês em créditos",
+      "provider": "Modal",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "US$ 30 renovados todo mês em GPU/CPU serverless cobrada por segundo, mas exige cartão válido cadastrado.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Starter (US$ 0/mês base) inclui US$ 30/mês de créditos para Functions e Sandboxes (até 10 GPUs simultâneas e 1 TiB/mês de egresso grátis).",
+      "verified_value": "US$ 30/mês (não acumula)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Exige método de pagamento válido cadastrado. Créditos não cobrem Model APIs (cobradas por token desde a 1ª requisição) e excedentes são cobrados por segundo.",
+      "official_url": "https://modal.com/pricing",
+      "sources": [
+        {
+          "title": "Modal — Página oficial de preços",
+          "url": "https://modal.com/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "first_seen_at": "2026-12-27T11:03:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "nvidia-nim-free-api",
       "name": "NVIDIA NIM — Endpoints gratuitos",
       "provider": "NVIDIA",
@@ -285,7 +401,7 @@
       "tier": "A",
       "tier_reason": "Ótima variedade de modelos fortes (Llama, DeepSeek, Mistral, Nemotron) sem cartão, porém restrito a testes e prototipagem.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Acesso gratuito via API compatível com OpenAI (https://integrate.api.nvidia.com/v1) aos modelos marcados com 'Free Endpoint: Available'.",
       "verified_value": "Acesso limitado por RPM (sem saldo fixo)",
@@ -327,7 +443,7 @@
       "tier": "A",
       "tier_reason": "Roteador unificado com vários modelos gratuitos numa só chave API, embora limitado a 50 req/dia sem recarga.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Chamadas gratuitas em modelos com sufixo :free e via openrouter/free (20 RPM). Sobe para 1.000 req/dia após comprar US$ 10 acumulados em créditos.",
       "verified_value": "20 RPM · 50 RPD (1.000 RPD após US$ 10)",
@@ -342,7 +458,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -364,7 +480,7 @@
       "tier": "A",
       "tier_reason": "Servidor Arm sempre grátis muito bom para bots e APIs próprias, mas exige cartão na abertura e cota caiu em 2026.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "1.500 OCPU-horas e 9.000 GB-horas por mês em instâncias VM.Standard.A1.Flex (equivalente a até 2 OCPUs e 12 GB de RAM grátis).",
       "verified_value": "2 OCPUs + 12 GB RAM (atualizado 2026)",
@@ -401,7 +517,7 @@
       "tier": "A",
       "tier_reason": "Sem cartão e com 200.000 tokens/dia por modelo forte, penalizado apenas pelo teto apertado de 20 requisições/dia.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Aplicado automaticamente quando não há método de pagamento vinculado; inclui modelos preview como gpt-oss-120b e gemma-4-31B-it.",
       "verified_value": "20 RPM · 20 RPD · 200.000 TPD por modelo",
@@ -438,7 +554,7 @@
       "tier": "B",
       "tier_reason": "Inferência extremamente rápida, mas exige método de pagamento e expira em 30 dias (sem plano grátis contínuo).",
       "status": "ativo",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Crédito promocional único de US$ 5 para testar a API de inferência Cerebras.",
       "verified_value": "US$ 5 (validade de 30 dias)",
@@ -475,7 +591,7 @@
       "tier": "B",
       "tier_reason": "Útil para testar RAG, embeddings e Rerank sem cartão, mas limitado a 1.000 chamadas/mês e apenas uso não comercial.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Chave de avaliação gratuita com 1.000 chamadas/mês (Chat 20 req/min, Rerank 10 req/min, Embed 2.000 inputs/min).",
       "verified_value": "1.000 chamadas/mês",
@@ -505,6 +621,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "lightning-ai-free-studio",
+      "name": "Lightning AI Studios (Plano Free)",
+      "provider": "Lightning AI",
+      "category": "gpu-nuvem",
+      "tier": "B",
+      "tier_reason": "Bom para protótipos em nuvem sem cartão inicial, porém exige reiniciar o Studio CPU após 4h e armazenamento acima de 10 GB é cobrado.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Inclui 1 Studio gratuito de 4 CPUs (4h contínuas sem custo antes de reiniciar), 10 GB grátis permanentes e créditos promocionais iniciais para testar GPU.",
+      "verified_value": "1 Studio CPU + 10 GB grátis + créditos iniciais",
+      "expires_at": null,
+      "expires_label": "Permanente (créditos iniciais variam)",
+      "conditions": "Valor exato dos créditos iniciais promocionais varia por conta/promoção (não confirmado como fixo mensal sem verificação). Armazenamento extra custa US$ 0,10/GB/mês.",
+      "official_url": "https://lightning.ai/pricing",
+      "sources": [
+        {
+          "title": "Lightning AI — Preços e cotas oficiais",
+          "url": "https://lightning.ai/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T11:03:00-03:00",
+      "first_seen_at": "2026-12-27T11:03:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "siliconflow-free-models",
       "name": "SiliconFlow — Modelos gratuitos",
       "provider": "SiliconFlow (SiliconCloud)",
@@ -512,7 +665,7 @@
       "tier": "B",
       "tier_reason": "Bom para tradução e OCR grátis (Hunyuan-MT, PaddleOCR-VL), porém a lista muda e prompts podem ser usados em treino.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Seleção rotativa de modelos utilitários gratuitos dentro dos limites RPM/TPM da plataforma (ex.: tradução e OCR de documentos).",
       "verified_value": "não verificado (lista e cotas dinâmicas)",
