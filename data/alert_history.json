@@ -41,6 +41,18 @@
       "id": "epic-monument-valley-3-dez2026",
       "event": "suppressed_by_urgent",
       "sent_at": "2026-12-27T15:35:15-03:00"
+    },
+    {
+      "key": "deepgram-200-credits::tier_s_new",
+      "id": "deepgram-200-credits",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-27T15:56:01-03:00"
+    },
+    {
+      "key": "requesty-free-tier::tier_s_new",
+      "id": "requesty-free-tier",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-27T15:56:01-03:00"
     }
   ]
 }

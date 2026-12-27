@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T15:34:36-03:00",
+  "collected_at": "2026-12-27T15:55:43-03:00",
   "source": "antigravity",
   "openrouter": {
     "ok": true,
@@ -65,13 +65,19 @@
   },
   "links": {
     "ok": true,
-    "checked": 18,
-    "ok_count": 17,
+    "checked": 27,
+    "ok_count": 25,
     "broken": [],
     "blocked": [
       {
-        "id": "epic-unbeatable-dez2026",
-        "url": "https://store.epicgames.com/pt-BR/free-games",
+        "id": "epic-monument-valley-3-dez2026",
+        "url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
+        "status": 403,
+        "state": "blocked"
+      },
+      {
+        "id": "vultr-creditos-boas-vindas",
+        "url": "https://www.vultr.com/coupons/",
         "status": 403,
         "state": "blocked"
       }

@@ -12,44 +12,54 @@ Este protocolo é seguido em toda patrulha automática (08:00, 14:00 e 20:00 —
    - Checagem HTTP dos links oficiais ativos (apontando links `broken` / 404).
 3. Use esses sinais primeiro para economizar tempo e evitar informação desatualizada.
 
-## 2. Escopo e Fontes
+## 2. Segurança contra Terceiros (regra rígida)
 
-Pesquise em **português, inglês e chinês** por oportunidades ativas e reais em:
+- **PROIBIDO** publicar relays/proxies comunitários, wrappers não afiliados, revendedores de chave, sites de "check-in diário" ou serviços anônimos que repassam APIs de terceiros (ex.: MegaSeek, Hollow API, Jarvis AI e equivalentes).
+- Publique **somente promoções, créditos e planos oficiais e diretos** de empresas e plataformas legítimas.
+- Quando uma comunidade (Reddit, X, V2EX, LINUX DO, GitHub) citar uma oferta, **confirme sempre na página oficial direta da própria empresa** antes de incluir no catálogo.
 
-- **Fontes oficiais prioritárias:** documentação de preços/cotas, blogs oficiais, repositórios oficiais no GitHub.
-- **Comunidades para descoberta (sempre confirmar na fonte oficial antes de publicar):** X, Reddit, GitHub, LINUX DO, V2EX.
-- **Categorias suportadas:**
-  - `apis-ia` — APIs e tokens de IA (prioridade máxima)
-  - `assinaturas-ia` — Assinaturas e planos gratuitos/promocionais de IA (prioridade máxima)
-  - `gpu-nuvem` — Créditos de GPU, servidores e nuvem
-  - `hospedagem-dominio` — Domínios e hospedagem
-  - `software-licenca` — Softwares, IDEs, licenças e jogos grátis oficiais
-  - `cupons-outros` — Cupons e promoções pontuais verificadas
+## 3. Faro para Promoções Reais (além do básico)
 
-## 3. Regras Inegociáveis de Veracidade
+Não se limite aos mesmos provedores permanentes já catalogados. A cada patrulha, procure ativamente em **português, inglês e chinês**:
 
-1. **Fonte oficial obrigatória:** nunca publique um benefício que só apareceu em post de rede social ou fórum sem confirmar a página oficial (`https://`). Prefira sempre o link direto da página de preços, limites ou resgate em vez da página inicial.
+1. **Promoções temporárias oficiais** e cupons legítimos (janelas de 24h, fim de ano, lançamentos, hackathons, créditos bônus).
+2. **Créditos altos de boas-vindas (US$ 100–300+)** de plataformas confiáveis de IA, voz, nuvem ou GPU (sempre deixando claro prazo de validade, cartão e risco de renovação).
+3. **Descontos sazonais e testes em grandes planos de IA** — vigiar especialmente **Google AI Pro / Google AI Ultra**, **ChatGPT Plus/Business**, **Claude Pro/Max/Ultra**, **Cursor** e **Perplexity** no Brasil.
+4. **Programas oficiais para estudantes ou open source** (ex.: Google AI para estudantes, GitHub Education, Claude for Open Source).
+5. **Giveaways oficiais de 24h** (ex.: Epic Games Store Brasil).
+
+Categorias suportadas:
+- `apis-ia` — APIs e tokens de IA (prioridade máxima)
+- `assinaturas-ia` — Assinaturas e planos gratuitos/promocionais de IA (prioridade máxima)
+- `gpu-nuvem` — Créditos de GPU, servidores e nuvem
+- `hospedagem-dominio` — Domínios e hospedagem
+- `software-licenca` — Softwares, IDEs, licenças e jogos grátis oficiais
+- `cupons-outros` — Cupons e promoções pontuais verificadas
+
+## 4. Regras Inegociáveis de Veracidade
+
+1. **Fonte oficial obrigatória:** nunca publique um benefício sem confirmar a página oficial (`https://`). Prefira sempre o link direto da página de preços, limites, cupons ou resgate em vez da página inicial.
 2. **Zero invenção:** nunca invente cotas, valores em dólar/real, datas de validade, limites de requisição ou URLs.
 3. **Transparência total:** qualquer campo que não esteja explicitamente confirmado na fonte oficial deve ser gravado como `"nao_verificado"` (ou `"não verificado"` em texto livre).
 4. **Prioridade para o usuário:** Brasil (`America/Sao_Paulo`), sem cartão, sem renovação automática e foco em APIs/tokens/assinaturas de IA.
 5. **Segurança e privacidade:**
    - **Proibido** fazer login, cadastro, pagamento, assinatura, resgate ou enviar dados pessoais sem autorização explícita.
-   - Sempre preencher `privacy_note` quando a fonte informar que prompts do plano grátis podem ser usados para treino/revisão ou quando for um serviço experimental de terceiros.
+   - Sempre preencher `privacy_note` quando a fonte informar que prompts do plano grátis podem ser usados para treino/revisão.
 
-## 4. Classificação S / A / B / C (valor real líquido)
+## 5. Classificação S / A / B / C (valor real líquido)
 
 Avalie pelo que sobra **depois das condições**, nunca pelo marketing:
 
-- **S:** valor excepcional e utilizável de verdade agora (cota generosa permanente ou promoção forte), preferencialmente sem cartão, sem renovação automática e acessível do Brasil.
-- **A:** ótimo valor prático com pequenas limitações (rate limit moderado, uso não comercial, KYC simples ou poucos modelos).
-- **B:** útil para testes específicos ou nichos, mas com restrições relevantes (crédito único pequeno, cartão obrigatório, expiração curta ou cota baixa).
-- **C:** benefício fraco, muito restrito, só para usuário novo com várias barreiras ou marcado com vários pontos não verificados.
+- **S:** valor excepcional e utilizável de verdade agora (cota generosa permanente, crédito oficial alto sem cartão ou promoção forte), sem renovação automática e idealmente acessível do Brasil.
+- **A:** ótimo valor prático com pequenas limitações (rate limit moderado, cartão só para verificação sem cobrança automática, uso não comercial ou elegibilidade específica).
+- **B:** útil para casos pontuais, mas com restrições relevantes (cartão com renovação automática se esquecer de cancelar, crédito único curto, KYC rigoroso ou cota baixa).
+- **C:** benefício fraco, muito restrito ou marcado com vários pontos não verificados.
 
-## 5. Ciclo de Atualização
+## 6. Ciclo de Atualização
 
 1. Ler `data/benefits.json` e manter os itens existentes que ainda estão válidos (atualizar `last_verified_at` apenas dos que forem reconfirmados).
 2. Substituir links quebrados (`404`/`410`) apontados em `data/live_signals.json` ou arquivar a promoção encerrada.
-3. Adicionar novos benefícios confirmados na fonte oficial (sem duplicar `id` nem `official_url`).
+3. Adicionar novos benefícios **oficiais e legítimos** (sem duplicar `id` nem `official_url`).
 4. Preencher `expires_at` em ISO-8601 com fuso `-03:00` quando houver data/hora exata confirmada; senão usar `null`.
 5. Rodar `python scripts/validate_catalog.py --fix --summary`:
    - Deduplica por `id` e `official_url` normalizado.

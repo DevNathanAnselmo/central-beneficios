@@ -1,6 +1,28 @@
 {
   "runs": [
     {
+      "at": "2026-12-27T15:55:43-03:00",
+      "source": "antigravity",
+      "summary": "OpenRouter: 18 modelos grátis · Kilo: 20 modelos grátis · Epic: Monument Valley 3 · Links: 25/27 OK (0 quebrados)",
+      "broken_links": 0,
+      "openrouter_free": 18,
+      "kilo_free": 20,
+      "epic_games": [
+        "Monument Valley 3"
+      ]
+    },
+    {
+      "at": "2026-12-27T15:54:04-03:00",
+      "source": "antigravity",
+      "summary": "OpenRouter: 18 modelos grátis · Kilo: 20 modelos grátis · Epic: Monument Valley 3 · Links: 20/21 OK (0 quebrados)",
+      "broken_links": 0,
+      "openrouter_free": 18,
+      "kilo_free": 20,
+      "epic_games": [
+        "Monument Valley 3"
+      ]
+    },
+    {
       "at": "2026-12-27T15:34:36-03:00",
       "source": "antigravity",
       "summary": "OpenRouter: 18 modelos grátis · Kilo: 20 modelos grátis · Epic: Monument Valley 3 · Links: 17/18 OK (0 quebrados)",

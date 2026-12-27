@@ -3,9 +3,9 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-27T15:34:36-03:00",
-    "total_verified": 21,
-    "notes": "Patrulha da tarde (27/12/2026): UNBEATABLE arquivado após encerrar às 13:00; incluído Monument Valley 3 na Epic Games Store (grátis até 28/12 13:00), promoção oficial Claude Holiday 2026 (uso 2x), Claude for Open Source (6 meses de Claude Ultra) e Cloudflare Pages Free; coleta ao vivo confirmada (OpenRouter: 18 modelos grátis, Kilo: 20 modelos grátis, 0 links quebrados)."
+    "last_patrol_at": "2026-12-27T15:55:00-03:00",
+    "total_verified": 27,
+    "notes": "Patrulha oficial reforçada em 27/12/2026 (tarde): adicionados Deepgram (US$ 200 sem cartão), Requesty (200 req/dia sem cartão), Google Cloud (US$ 300/90d sem cobrança auto), Google AI Plus Estudantes BR (1 ano), ChatGPT Business (1 mês com alerta de renovação R$ 130/mês) e Vultr (US$ 200–300/30d). Relays/proxies de terceiros (MegaSeek, Hollow API, Jarvis AI) foram explicitamente bloqueados por segurança."
   },
   "benefits": [
     {
@@ -93,6 +93,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "deepgram-200-credits",
+      "name": "Deepgram API — US$ 200 em créditos grátis",
+      "provider": "Deepgram",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "US$ 200 reais em créditos de voz/transcrição (STT/TTS/Voice Agent) sem cartão e sem validade curta.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Ao criar conta no plano Pay As You Go, você recebe US$ 200 em créditos gratuitos para APIs de Speech-to-Text (ex.: Nova-3), Text-to-Speech e Voice Agent.",
+      "verified_value": "US$ 200 em créditos (sem validade)",
+      "expires_at": null,
+      "expires_label": "Sem expiração no crédito inicial",
+      "conditions": "Não exige cartão para começar. Só passa a cobrar se você optar por continuar após esgotar os US$ 200 de crédito.",
+      "official_url": "https://deepgram.com/pricing",
+      "sources": [
+        {
+          "title": "Deepgram — Página oficial de preços",
+          "url": "https://deepgram.com/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:55:00-03:00",
+      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "google-gemini-api-free",
       "name": "Gemini API (Free Tier)",
       "provider": "Google AI Studio",
@@ -165,6 +202,43 @@
         "auto_renew": "nao",
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "requesty-free-tier",
+      "name": "Requesty — 200 req/dia grátis (sem cartão)",
+      "provider": "Requesty",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "200 requisições por dia em modelos gratuitos sem cartão — 4x mais que o limite básico do OpenRouter.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Roteador oficial compatível com OpenAI (https://router.requesty.ai/v1) com 200 req/dia e 20 req/min em modelos gratuitos selecionados, além de cache e fallback.",
+      "verified_value": "200 req/dia · 20 RPM (US$ 0)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset diário)",
+      "conditions": "Não pede cartão no plano Free. Se fizer recarga no modo Pay-As-You-Go, o limite de modelos gratuitos sobe para 1.000 req/dia (com taxa de 5% em uso pago).",
+      "official_url": "https://www.requesty.ai/pricing",
+      "sources": [
+        {
+          "title": "Requesty — Página oficial de preços",
+          "url": "https://www.requesty.ai/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:55:00-03:00",
+      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -319,6 +393,80 @@
         "requires_id_kyc": "nao",
         "works_in_brazil": "sim",
         "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "google-ai-plus-estudantes-br",
+      "name": "Google AI Plus — 1 ano grátis para estudantes",
+      "provider": "Google One / Gemini",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "Um ano inteiro oficial de plano pago de IA do Google no Brasil para quem tem vínculo universitário ativo.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Campanha oficial de 1 ano gratuito do plano Google AI Plus com limites ampliados no Gemini, recursos de estudo e armazenamento em nuvem do Google One.",
+      "verified_value": "12 meses grátis (estudantes elegíveis)",
+      "expires_at": null,
+      "expires_label": "Enquanto campanha estudantil estiver ativa",
+      "conditions": "Restrito a estudantes universitários elegíveis no Brasil (verificação de matrícula via SheerID; restrições de idade conforme regulamento da conta). Confira cobrança após 12 meses na tela de adesão.",
+      "official_url": "https://gemini.google/students/",
+      "sources": [
+        {
+          "title": "Google Gemini — Página oficial para estudantes",
+          "url": "https://gemini.google/students/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:55:00-03:00",
+      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao_verificado",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "google-cloud-300-trial",
+      "name": "Google Cloud — US$ 300 por 90 dias (sem cobrança auto)",
+      "provider": "Google Cloud",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "Crédito oficial alto (US$ 300 por 90 dias) com proteção oficial: não cobra nada automaticamente ao terminar.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "US$ 300 em créditos oficiais válidos por 90 dias para testar servidores, APIs de IA (Vertex AI) e serviços em nuvem do Google.",
+      "verified_value": "US$ 300 (validade de 90 dias)",
+      "expires_at": null,
+      "expires_label": "90 dias após ativar o trial",
+      "conditions": "Exige cartão apenas para verificação anti-fraude (retenção temporária devolvida em 1–14 dias úteis). Ao acabar o prazo ou saldo, a conta para e NÃO cobra sem você ativar manualmente o plano pago.",
+      "official_url": "https://cloud.google.com/free",
+      "sources": [
+        {
+          "title": "Google Cloud — Free Program oficial",
+          "url": "https://cloud.google.com/free",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:55:00-03:00",
+      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
         "privacy_note": null
       },
       "redeemed_at": null,
@@ -663,6 +811,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "chatgpt-business-1-mes-gratis",
+      "name": "ChatGPT Business — 1 mês grátis (alerta de renovação)",
+      "provider": "OpenAI",
+      "category": "assinaturas-ia",
+      "tier": "B",
+      "tier_reason": "Teste oficial valioso, mas exige cartão e renova cobrando R$ 130/mês por assento se esquecer de cancelar.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Campanha pontual de 1 mês grátis no plano ChatGPT Business para novos workspaces e contas elegíveis (confira se aparece R$ 0,00 no checkout).",
+      "verified_value": "1 mês grátis (depois R$ 130/mês por usuário)",
+      "expires_at": null,
+      "expires_label": "30 dias após ativação (verificar elegibilidade)",
+      "conditions": "Exige cartão de crédito e renova automaticamente a R$ 130/usuário/mês (mensal) se não cancelar antes do fim do período. Plano Business exige atenção ao mínimo de assentos exibido no checkout.",
+      "official_url": "https://chatgpt.com/pt-BR/pricing/",
+      "sources": [
+        {
+          "title": "OpenAI ChatGPT — Preços oficiais (Brasil)",
+          "url": "https://chatgpt.com/pt-BR/pricing/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:55:00-03:00",
+      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "confidence": "media",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "claude-for-open-source-ultra",
       "name": "Claude for Open Source — 6 meses de Claude Ultra grátis",
       "provider": "Anthropic",
@@ -816,6 +1001,43 @@
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": "Entradas e saídas em modelos gratuitos podem ser usadas para avaliação ou treinamento pela plataforma."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "vultr-creditos-boas-vindas",
+      "name": "Vultr — US$ 200 a US$ 300 em créditos (30 dias)",
+      "provider": "Vultr",
+      "category": "gpu-nuvem",
+      "tier": "B",
+      "tier_reason": "Crédito oficial alto de nuvem, porém dura só 30 dias, exige cartão válido e cobra por hora após expirar.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Códigos oficiais de boas-vindas para contas novas: FLYTWOHUNDRED (US$ 200) e FLY300VULTR (US$ 300), válidos em instâncias Cloud Compute e produtos selecionados.",
+      "verified_value": "US$ 200–300 (validade de 30 dias)",
+      "expires_at": null,
+      "expires_label": "30 dias após ativar o crédito",
+      "conditions": "Somente contas novas com cartão válido. Saldo não usado some após 30 dias. Recursos deixados ligados passam a cobrar por hora no cartão automaticamente. Certas GPUs bare-metal podem ficar excluídas.",
+      "official_url": "https://www.vultr.com/coupons/",
+      "sources": [
+        {
+          "title": "Vultr — Página oficial de cupons e ofertas",
+          "url": "https://www.vultr.com/coupons/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-27T15:55:00-03:00",
+      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
       },
       "redeemed_at": null,
       "renewal_alert_at": null
