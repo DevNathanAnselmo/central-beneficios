@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0D10">
+  <title>Central de Benefícios Gratuitos</title>
+  <meta name="description" content="Painel de APIs, tokens, créditos de IA, nuvem e licenças verificados na fonte oficial para uso no Brasil.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="header-main">
+        <div class="brand-block">
+          <h1 class="site-title">Central de Benefícios</h1>
+          <p class="site-meta" id="last-patrol-label">Carregando última verificação…</p>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="btn-backup" aria-label="Exportar ou importar dados salvos" title="Backup local">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="btn-theme" aria-label="Alternar tema claro e escuro" title="Alternar tema">
+            <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <dl class="kpi-strip" aria-label="Resumo do catálogo">
+        <div class="kpi-item">
+          <dt class="kpi-label">Ativos</dt>
+          <dd class="kpi-value" id="kpi-active">—</dd>
+        </div>
+        <div class="kpi-item">
+          <dt class="kpi-label">Destaques S</dt>
+          <dd class="kpi-value kpi-amber" id="kpi-tier-s">—</dd>
+        </div>
+        <div class="kpi-item">
+          <dt class="kpi-label">Expirando</dt>
+          <dd class="kpi-value kpi-red" id="kpi-expiring">—</dd>
+        </div>
+        <div class="kpi-item">
+          <dt class="kpi-label">Próxima patrulha</dt>
+          <dd class="kpi-value" id="kpi-next-patrol">—</dd>
+        </div>
+      </dl>
+    </header>
+
+    <nav class="tabs-bar" aria-label="Seções de benefícios">
+      <div class="tabs-scroll" id="tabs-container" role="tablist">
+        <button type="button" role="tab" class="tab-btn active" data-tab="hoje" aria-selected="true">
+          Hoje <span class="tab-count" data-count="hoje">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="destaques-s" aria-selected="false">
+          Destaques S <span class="tab-count" data-count="destaques-s">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="expirando" aria-selected="false">
+          Expirando em breve <span class="tab-count" data-count="expirando">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="permanente" aria-selected="false">
+          Grátis permanente <span class="tab-count" data-count="permanente">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="resgatados" aria-selected="false">
+          Já resgatados <span class="tab-count" data-count="resgatados">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="colecao" aria-selected="false">
+          Minha coleção <span class="tab-count" data-count="colecao">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="arquivados" aria-selected="false">
+          Arquivados <span class="tab-count" data-count="arquivados">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <section class="controls-panel" aria-label="Busca e filtros">
+        <div class="controls-row">
+          <div class="field-group field-search">
+            <label for="search-input" class="field-label">Buscar</label>
+            <input id="search-input" type="search" class="field-input" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="field-group">
+            <label for="category-select" class="field-label">Categoria</label>
+            <select id="category-select" class="field-input">
+              <option value="todas">Todas</option>
+              <option value="apis-ia">APIs e tokens de IA</option>
+              <option value="assinaturas-ia">Assinaturas de IA</option>
+              <option value="gpu-nuvem">GPU e nuvem</option>
+              <option value="hospedagem-dominio">Domínio e hospedagem</option>
+              <option value="software-licenca">Software e licenças</option>
+              <option value="cupons-outros">Cupons e outros</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="sort-select" class="field-label">Ordenar</label>
+            <select id="sort-select" class="field-input">
+              <option value="prioridade">Prioridade real</option>
+              <option value="prazo">Prazo mais curto</option>
+              <option value="recente">Verificação recente</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="toggle-row" role="group" aria-label="Filtros rápidos">
+          <button type="button" class="filter-toggle" data-filter="noCard" aria-pressed="false">Sem cartão</button>
+          <button type="button" class="filter-toggle" data-filter="noAutoRenew" aria-pressed="false">Sem renovação</button>
+          <button type="button" class="filter-toggle" data-filter="brazilOk" aria-pressed="false">Brasil</button>
+          <button type="button" class="filter-toggle" data-filter="onlySA" aria-pressed="false">Só S e A</button>
+          <button type="button" class="clear-filters-btn" id="btn-clear-filters" hidden>Limpar filtros</button>
+        </div>
+      </section>
+
+      <div id="state-banner" class="state-banner" role="status" aria-live="polite" hidden></div>
+
+      <section id="cards-grid" class="cards-grid" aria-label="Lista de benefícios"></section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Verificado na fonte oficial. Sem login, cadastro, pagamento ou resgate automático.</p>
+      <p>Marcações salvas localmente neste aparelho. Horários em Brasília (UTC-3).</p>
+    </footer>
+  </div>
+
+  <dialog id="renew-dialog" class="modal-dialog" aria-labelledby="renew-dialog-title">
+    <form id="renew-form" class="modal-card" method="dialog">
+      <h2 id="renew-dialog-title" class="modal-title">Marcar como resgatado</h2>
+      <p class="modal-desc" id="renew-dialog-name"></p>
+      <div class="field-group">
+        <label for="renew-date-input" class="field-label">Lembrete de vencimento ou cobrança (opcional)</label>
+        <input id="renew-date-input" type="date" class="field-input">
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="btn-renew-cancel">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Confirmar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="backup-dialog" class="modal-dialog" aria-labelledby="backup-dialog-title">
+    <div class="modal-card">
+      <h2 id="backup-dialog-title" class="modal-title">Backup local</h2>
+      <p class="modal-desc">Exporte ou importe sua coleção, itens resgatados e lembretes entre celular e computador.</p>
+      <div class="backup-actions">
+        <button type="button" class="btn btn-primary" id="btn-export-state">Exportar JSON</button>
+        <label class="btn btn-secondary file-label" for="input-import-state">
+          Importar JSON
+          <input id="input-import-state" type="file" accept="application/json,.json" hidden>
+        </label>
+      </div>
+      <p class="backup-status" id="backup-status" role="status"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="btn-backup-close">Fechar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

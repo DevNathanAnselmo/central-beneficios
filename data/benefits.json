@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "timezone": "America/Sao_Paulo",
+    "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
+    "last_patrol_at": "2026-12-26T21:45:00-03:00",
+    "total_verified": 14,
+    "notes": "Primeira patrulha verificada em português, inglês e chinês. GitHub Models foi excluído (descontinuado oficialmente em 30/07/2026). Mistral API Free Mode foi excluído (retorna HTTP 402 sem método de pagamento)."
+  },
+  "benefits": [
+    {
+      "id": "epic-unbeatable-dez2026",
+      "name": "UNBEATABLE grátis na Epic Games Store",
+      "provider": "Epic Games Store",
+      "category": "software-licenca",
+      "tier": "S",
+      "tier_reason": "Jogo pago resgatado para sempre em menos de 24h, sem cartão e sem renovação automática.",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Resgate definitivo do jogo de ritmo e aventura UNBEATABLE (D-CELL Games) durante a janela misteriosa de 24 horas de Natal.",
+      "verified_value": "US$ 27,99 (grátis por 24h)",
+      "expires_at": "2026-12-27T13:00:00-03:00",
+      "expires_label": "Até 27/12/2026 13:00 (Brasília)",
+      "conditions": "Precisa resgatar dentro da janela de 24h para manter permanentemente na biblioteca da conta Epic.",
+      "official_url": "https://store.epicgames.com",
+      "sources": [
+        {
+          "title": "Epic Games Store — Página oficial",
+          "url": "https://store.epicgames.com",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "sybil-promo-108-modelos",
+      "name": "Sybil — Promoção 108+ modelos grátis",
+      "provider": "Sybil",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "Volume raro de 108+ modelos open source em chat e API compatível com OpenAI sem cobrança automática no fim do período.",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Acesso gratuito em chat e API (https://api.hub.sybil.com/v1) ao catálogo de 108+ modelos open source (DeepSeek, Qwen, GLM, MiniMax, gpt-oss).",
+      "verified_value": "108+ modelos liberados grátis até o fim da promo",
+      "expires_at": "2027-01-01T14:00:00-03:00",
+      "expires_label": "Até 01/01/2027 14:00 (Brasília)",
+      "conditions": "Após 01/01/2027 às 14:00 (Brasília) não há plano grátis permanente: planos pagos começam em US$ 20/mês ou créditos a partir de US$ 10.",
+      "official_url": "https://sybil.com",
+      "sources": [
+        {
+          "title": "Sybil — Portal oficial",
+          "url": "https://sybil.com",
+          "type": "oficial"
+        },
+        {
+          "title": "Comunidade PHCorner — Detalhes do prazo (01/01/2027 09:00 PT)",
+          "url": "https://phcorner.org",
+          "type": "comunidade"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "media",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao_verificado",
+        "privacy_note": "Durante a promoção, requisições podem ser registradas ou mantidas. Não envie código privado, senhas ou dados sensíveis."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "google-gemini-api-free",
+      "name": "Gemini API (Free Tier)",
+      "provider": "Google AI Studio",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "Grátis permanente, oficialmente liberado no Brasil, sem cartão e sem risco de cobrança automática.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Acesso gratuito a modelos selecionados da família Gemini (Flash / Flash-Lite) com limites independentes por modelo (RPM, TPM e RPD).",
+      "verified_value": "US$ 0 (cotas variam por modelo no painel)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset diário 00:00 PT)",
+      "conditions": "Limites aplicados por projeto; ao atingir o teto, retorna HTTP 429 sem cobrar. Modelos de ponta pagos ficam fora do nível gratuito.",
+      "official_url": "https://aistudio.google.com",
+      "sources": [
+        {
+          "title": "Google AI Studio / Gemini API pricing & rate limits",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing",
+          "type": "oficial"
+        },
+        {
+          "title": "Regiões suportadas pela Gemini API (inclui Brasil)",
+          "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": "No plano gratuito, prompts e conteúdos enviados podem ser usados pelo Google para melhorar produtos e serviços."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "groq-api-free",
+      "name": "GroqCloud API (Free Tier)",
+      "provider": "Groq",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "Velocidade muito alta, sem cartão, suporta Brasil e inclui modelos de chat e transcrição Whisper.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Acesso gratuito a modelos open-weight (como gpt-oss-20b, gpt-oss-120b e Qwen) e áudio Whisper com limites por organização.",
+      "verified_value": "10–30 RPM · 100–1.000 RPD · 8K TPM · 200K TPD",
+      "expires_at": null,
+      "expires_label": "Permanente (reset diário)",
+      "conditions": "O teto de 8.000 tokens/minuto (TPM) costuma ser o primeiro limite atingido em prompts longos. Cotas exatas ficam em Settings > Limits.",
+      "official_url": "https://console.groq.com/docs/rate-limits",
+      "sources": [
+        {
+          "title": "GroqCloud Docs — Rate Limits",
+          "url": "https://console.groq.com/docs/rate-limits",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "cloudflare-workers-ai-free",
+      "name": "Cloudflare Workers AI (Free Tier)",
+      "provider": "Cloudflare",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Cota diária confiável e permanente (10.000 Neurons/dia) sem cobrança surpresa no plano Workers Free.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "10.000 Neurons por dia inclusos para rodar inferência de LLMs, embeddings e modelos de visão/áudio na rede global da Cloudflare.",
+      "verified_value": "10.000 Neurons/dia (reset 00:00 UTC)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset diário 21:00 Brasília)",
+      "conditions": "No plano Free a chamada simplesmente para ao atingir a cota diária. Excedente pago (US$ 0,011/1.000 Neurons) só ocorre no plano Paid.",
+      "official_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "sources": [
+        {
+          "title": "Cloudflare Docs — Workers AI Pricing",
+          "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "github-copilot-free",
+      "name": "GitHub Copilot Free",
+      "provider": "GitHub",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "Assinatura real grátis sem cartão direto no editor, com limite de 2.000 completions/mês e seleção automática de modelo.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano gratuito individual com 2.000 completions de código por mês e uso limitado de chat e agentes dentro do editor.",
+      "verified_value": "US$ 0 · 2.000 completions/mês",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Disponível apenas para contas individuais sem licença via organização. Usa seleção automática de modelos (não permite escolher manualmente).",
+      "official_url": "https://github.com/features/copilot/plans",
+      "sources": [
+        {
+          "title": "GitHub Copilot — Planos oficiais",
+          "url": "https://github.com/features/copilot/plans",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "kaggle-free-gpu",
+      "name": "Kaggle Notebooks (GPUs grátis)",
+      "provider": "Kaggle / Google",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "Cota previsível e documentada de 30h semanais com NVIDIA T4 x2 sem cartão de crédito.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Acesso semanal a aceleradores de GPU gratuitos (como NVIDIA T4 x2) para notebooks interativos ou em lote.",
+      "verified_value": "30h/semana (sessões de até 12h)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset sábado 00:00 UTC)",
+      "conditions": "Cota visível em tempo real nas configurações da conta; pode variar para cima dependendo da demanda da plataforma.",
+      "official_url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+      "sources": [
+        {
+          "title": "Kaggle Docs — Efficient GPU Usage",
+          "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "nvidia-nim-free-api",
+      "name": "NVIDIA NIM — Endpoints gratuitos",
+      "provider": "NVIDIA",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Ótima variedade de modelos fortes (Llama, DeepSeek, Mistral, Nemotron) sem cartão, porém restrito a testes e prototipagem.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Acesso gratuito via API compatível com OpenAI (https://integrate.api.nvidia.com/v1) aos modelos marcados com 'Free Endpoint: Available'.",
+      "verified_value": "Acesso limitado por RPM (sem saldo fixo)",
+      "expires_at": null,
+      "expires_label": "Permanente (sujeito a limite RPM)",
+      "conditions": "Exige conta gratuita no NVIDIA Developer Program. Uso apenas para desenvolvimento, testes e protótipos (não comercial/produção).",
+      "official_url": "https://build.nvidia.com",
+      "sources": [
+        {
+          "title": "NVIDIA Build — Catálogo de APIs NIM",
+          "url": "https://build.nvidia.com",
+          "type": "oficial"
+        },
+        {
+          "title": "NVIDIA Developer — Documentação NIM",
+          "url": "https://developer.nvidia.com/nim",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "openrouter-free-models",
+      "name": "OpenRouter — Modelos :free",
+      "provider": "OpenRouter",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Roteador unificado com vários modelos gratuitos numa só chave API, embora limitado a 50 req/dia sem recarga.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Chamadas gratuitas em modelos com sufixo :free e via openrouter/free (20 RPM). Sobe para 1.000 req/dia após comprar US$ 10 acumulados em créditos.",
+      "verified_value": "20 RPM · 50 RPD (1.000 RPD após US$ 10)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset 21:00 Brasília)",
+      "conditions": "Tentativas com erro também contam no limite diário. Plugins pagos (como busca web ou parsers PDF) exigem saldo positivo.",
+      "official_url": "https://openrouter.ai/docs/api-reference/limits",
+      "sources": [
+        {
+          "title": "OpenRouter Docs — Rate Limits",
+          "url": "https://openrouter.ai/docs/api-reference/limits",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "oracle-cloud-always-free-arm",
+      "name": "Oracle Cloud Always Free (Ampere A1)",
+      "provider": "Oracle Cloud",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "Servidor Arm sempre grátis muito bom para bots e APIs próprias, mas exige cartão na abertura e cota caiu em 2026.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "1.500 OCPU-horas e 9.000 GB-horas por mês em instâncias VM.Standard.A1.Flex (equivalente a até 2 OCPUs e 12 GB de RAM grátis).",
+      "verified_value": "2 OCPUs + 12 GB RAM (atualizado 2026)",
+      "expires_at": null,
+      "expires_label": "Permanente (limite mensal)",
+      "conditions": "Atenção: limite antigo de 4 OCPUs / 24 GB foi reduzido em 2026. Precisa criar na região principal (home region) e é comum ver falta de capacidade.",
+      "official_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+      "sources": [
+        {
+          "title": "Oracle Cloud Docs — Always Free Resources",
+          "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "sambanova-cloud-free",
+      "name": "SambaNova Cloud (Free Tier)",
+      "provider": "SambaNova",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Sem cartão e com 200.000 tokens/dia por modelo forte, penalizado apenas pelo teto apertado de 20 requisições/dia.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Aplicado automaticamente quando não há método de pagamento vinculado; inclui modelos preview como gpt-oss-120b e gemma-4-31B-it.",
+      "verified_value": "20 RPM · 20 RPD · 200.000 TPD por modelo",
+      "expires_at": null,
+      "expires_label": "Permanente (reset diário)",
+      "conditions": "Ao bater RPM, RPD ou TPD (o que vier primeiro), retorna erro de limite. Modelos preview podem mudar sem aviso.",
+      "official_url": "https://docs.sambanova.ai/cloud/docs/get-started/rate-limits",
+      "sources": [
+        {
+          "title": "SambaNova Cloud Docs — Rate Limits",
+          "url": "https://docs.sambanova.ai/cloud/docs/get-started/rate-limits",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "cerebras-inference-trial",
+      "name": "Cerebras Inference (Crédito trial)",
+      "provider": "Cerebras",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Inferência extremamente rápida, mas exige método de pagamento e expira em 30 dias (sem plano grátis contínuo).",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Crédito promocional único de US$ 5 para testar a API de inferência Cerebras.",
+      "verified_value": "US$ 5 (validade de 30 dias)",
+      "expires_at": null,
+      "expires_label": "30 dias após ativar a conta",
+      "conditions": "Exige cadastrar método de pagamento para verificação. Não existe cota diária gratuita permanente após o crédito acabar.",
+      "official_url": "https://inference-docs.cerebras.ai",
+      "sources": [
+        {
+          "title": "Cerebras Inference — Documentação oficial",
+          "url": "https://inference-docs.cerebras.ai",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "nao_verificado",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "cohere-trial-api",
+      "name": "Cohere API (Trial Key)",
+      "provider": "Cohere",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Útil para testar RAG, embeddings e Rerank sem cartão, mas limitado a 1.000 chamadas/mês e apenas uso não comercial.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Chave de avaliação gratuita com 1.000 chamadas/mês (Chat 20 req/min, Rerank 10 req/min, Embed 2.000 inputs/min).",
+      "verified_value": "1.000 chamadas/mês",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Restrito a prototipagem e avaliação não comercial. Para produção ou limites maiores exige plano pago.",
+      "official_url": "https://docs.cohere.com/docs/rate-limits",
+      "sources": [
+        {
+          "title": "Cohere Docs — Rate Limits",
+          "url": "https://docs.cohere.com/docs/rate-limits",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "siliconflow-free-models",
+      "name": "SiliconFlow — Modelos gratuitos",
+      "provider": "SiliconFlow (SiliconCloud)",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Bom para tradução e OCR grátis (Hunyuan-MT, PaddleOCR-VL), porém a lista muda e prompts podem ser usados em treino.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Seleção rotativa de modelos utilitários gratuitos dentro dos limites RPM/TPM da plataforma (ex.: tradução e OCR de documentos).",
+      "verified_value": "não verificado (lista e cotas dinâmicas)",
+      "expires_at": null,
+      "expires_label": "Contínuo (modelos podem mudar)",
+      "conditions": "Recomendado apenas para testes e protótipos; confira o catálogo em tempo real antes de integrar.",
+      "official_url": "https://siliconflow.com/pricing",
+      "sources": [
+        {
+          "title": "SiliconFlow — Pricing oficial",
+          "url": "https://siliconflow.com/pricing",
+          "type": "oficial"
+        },
+        {
+          "title": "SiliconFlow Docs",
+          "url": "https://docs.siliconflow.com",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-26T21:45:00-03:00",
+      "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "media",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "Entradas e saídas em modelos gratuitos podem ser usadas para avaliação ou treinamento pela plataforma."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    }
+  ]
+}
