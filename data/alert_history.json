@@ -1,3 +1,34 @@
 {
-  "sent": []
+  "sent": [
+    {
+      "key": "epic-unbeatable-dez2026::expiring_24h::2026-12-27",
+      "id": "epic-unbeatable-dez2026",
+      "event": "expiring_24h",
+      "sent_at": "2026-12-27T11:04:40-03:00"
+    },
+    {
+      "key": "sybil-promo-108-modelos::tier_s_new",
+      "id": "sybil-promo-108-modelos",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-27T11:04:40-03:00"
+    },
+    {
+      "key": "google-gemini-api-free::tier_s_new",
+      "id": "google-gemini-api-free",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-27T11:04:40-03:00"
+    },
+    {
+      "key": "groq-api-free::tier_s_new",
+      "id": "groq-api-free",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-27T11:04:40-03:00"
+    },
+    {
+      "key": "zai-glm-flash-free::tier_s_new",
+      "id": "zai-glm-flash-free",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-27T11:04:40-03:00"
+    }
+  ]
 }
