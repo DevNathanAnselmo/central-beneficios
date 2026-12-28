@@ -1,6 +1,17 @@
 {
   "runs": [
     {
+      "at": "2026-12-28T18:26:10-03:00",
+      "source": "github-actions",
+      "summary": "OpenRouter: 18 modelos grátis · Kilo: 19 modelos grátis · Epic: Alien: Isolation · Links: 38/40 OK (0 quebrados)",
+      "broken_links": 0,
+      "openrouter_free": 18,
+      "kilo_free": 19,
+      "epic_games": [
+        "Alien: Isolation"
+      ]
+    },
+    {
       "at": "2026-12-28T14:00:12-03:00",
       "source": "antigravity",
       "summary": "OpenRouter: 18 modelos grátis · Kilo: 19 modelos grátis · Epic: Alien: Isolation · Links: 34/36 OK (0 quebrados)",

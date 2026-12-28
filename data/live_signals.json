@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-28T14:00:12-03:00",
-  "source": "antigravity",
+  "collected_at": "2026-12-28T18:26:10-03:00",
+  "source": "github-actions",
   "openrouter": {
     "ok": true,
     "free_count": 18,
@@ -65,13 +65,13 @@
   },
   "links": {
     "ok": true,
-    "checked": 36,
-    "ok_count": 34,
+    "checked": 40,
+    "ok_count": 38,
     "broken": [],
     "blocked": [
       {
-        "id": "epic-monument-valley-3-dez2026",
-        "url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
+        "id": "epic-alien-isolation-dez2026",
+        "url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
         "status": 403,
         "state": "blocked"
       },
