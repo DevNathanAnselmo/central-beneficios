@@ -743,7 +743,7 @@
       "category": "assinaturas-ia",
       "tier": "B",
       "tier_reason": "Dobra na prática os limites de 5 horas e semanais (consumo conta pela metade) na web, desktop, celular e Claude Code, mas exige plano pago e conta criada antes de 21/12/2026.",
-      "status": "ativo",
+      "status": "expirando",
       "is_new_today": true,
       "in_collection": false,
       "benefit_summary": "Multiplicador automático de 2x nos limites de uso (cada interação conta metade para o limite de 5h e semanal) em Claude Pro, Max, Ultra, Team e Enterprise por assento.",
