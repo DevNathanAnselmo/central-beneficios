@@ -3,11 +3,53 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-27T15:55:00-03:00",
-    "total_verified": 27,
-    "notes": "Patrulha oficial reforçada em 27/12/2026 (tarde): adicionados Deepgram (US$ 200 sem cartão), Requesty (200 req/dia sem cartão), Google Cloud (US$ 300/90d sem cobrança auto), Google AI Plus Estudantes BR (1 ano), ChatGPT Business (1 mês com alerta de renovação R$ 130/mês) e Vultr (US$ 200–300/30d). Relays/proxies de terceiros (MegaSeek, Hollow API, Jarvis AI) foram explicitamente bloqueados por segurança."
+    "last_patrol_at": "2026-12-28T08:10:00-03:00",
+    "total_verified": 36,
+    "notes": "Patrulha matinal 28/12/2026 (08:00 BRT): adicionado giveaway de 24h Memoria na GOG (até 11:00 BRT hoje), créditos oficiais AWS (até US$ 200/6m), Microsoft Azure (US$ 200/30d), OVHcloud (US$ 200/1m), AssemblyAI (US$ 50 sem cartão), GitHub Student Developer Pack, OpenCode Console (modelos grátis temporários), Alibaba Cloud Model Studio (1M tokens/modelo) e Cartesia (20k/mês). Atualizado Google AI Plus Estudantes BR com prazo oficial de resgate até 31/12/2026 e aviso de renovação."
   },
   "benefits": [
+    {
+      "id": "gog-memoria-dez2026",
+      "name": "Memoria grátis na GOG.COM (sem DRM)",
+      "provider": "GOG.COM",
+      "category": "software-licenca",
+      "tier": "S",
+      "tier_reason": "Jogo pago completo (R$ 24,99) resgatado para sempre sem DRM, sem cartão e sem renovação automática, encerrando hoje às 11:00.",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Resgate gratuito e definitivo (sem DRM) do jogo de aventura Memoria através do banner de giveaway na página inicial da GOG durante a promoção de inverno.",
+      "verified_value": "R$ 24,99 (grátis por tempo limitado)",
+      "expires_at": "2026-12-28T11:00:59-03:00",
+      "expires_label": "Até 28/12/2026 11:00 (Brasília)",
+      "conditions": "Resgate obrigatório pelo banner de giveaway na página inicial da GOG (https://www.gog.com/en/) antes de 28/12/2026 às 11:00 (Brasília). Ao resgatar, aceita e-mails promocionais da GOG (pode cancelar depois nas configurações).",
+      "official_url": "https://www.gog.com/en/game/memoria",
+      "sources": [
+        {
+          "title": "GOG.COM — Memoria",
+          "url": "https://www.gog.com/en/game/memoria",
+          "type": "oficial"
+        },
+        {
+          "title": "GOG.COM — Banner oficial do giveaway",
+          "url": "https://www.gog.com/en/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": "O resgate do giveaway inscreve a conta na newsletter promocional da GOG (cancelável posteriormente nas preferências)."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
     {
       "id": "epic-monument-valley-3-dez2026",
       "name": "Monument Valley 3 grátis na Epic Games Store",
@@ -16,7 +58,7 @@
       "tier": "S",
       "tier_reason": "Jogo pago resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
       "status": "expirando",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Resgate definitivo do jogo de quebra-cabeça Monument Valley 3 na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
       "verified_value": "US$ 14,99 (grátis por 24h)",
@@ -36,7 +78,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
       "first_seen_at": "2026-12-27T15:34:36-03:00",
       "confidence": "alta",
       "alerts": {
@@ -100,7 +142,7 @@
       "tier": "S",
       "tier_reason": "US$ 200 reais em créditos de voz/transcrição (STT/TTS/Voice Agent) sem cartão e sem validade curta.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Ao criar conta no plano Pay As You Go, você recebe US$ 200 em créditos gratuitos para APIs de Speech-to-Text (ex.: Nova-3), Text-to-Speech e Voice Agent.",
       "verified_value": "US$ 200 em créditos (sem validade)",
@@ -216,7 +258,7 @@
       "tier": "S",
       "tier_reason": "200 requisições por dia em modelos gratuitos sem cartão — 4x mais que o limite básico do OpenRouter.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Roteador oficial compatível com OpenAI (https://router.requesty.ai/v1) com 200 req/dia e 20 req/min em modelos gratuitos selecionados, além de cache e fallback.",
       "verified_value": "200 req/dia · 20 RPM (US$ 0)",
@@ -253,7 +295,7 @@
       "tier": "S",
       "tier_reason": "Dois modelos Flash modernos com entrada e saída a US$ 0/1M tokens na API oficial, sem prazo de expiração anunciado.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Modelos GLM-4.5-Flash e GLM-4.7-Flash listados a US$ 0 para entrada, entrada em cache e saída por 1 milhão de tokens na API internacional da Z.AI.",
       "verified_value": "US$ 0 / 1M tokens (entrada e saída)",
@@ -288,6 +330,122 @@
       "renewal_alert_at": null
     },
     {
+      "id": "google-ai-plus-estudantes-br",
+      "name": "Google AI Plus — 1 ano grátis para estudantes",
+      "provider": "Google One / Gemini",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "Um ano inteiro oficial de plano pago de IA do Google no Brasil para quem tem vínculo universitário ativo.",
+      "status": "expirando",
+      "is_new_today": false,
+      "in_collection": false,
+      "benefit_summary": "Campanha oficial de 1 ano gratuito do plano Google AI Plus para estudantes universitários, com limites 2x maiores no Gemini, Gemini Omni, uploads ilimitados em notebooks de estudo, Gemini Live e 400 GB no Google One.",
+      "verified_value": "12 meses grátis (R$ 24,99/mês depois; 400 GB + Gemini Omni)",
+      "expires_at": "2026-12-31T23:59:59-03:00",
+      "expires_label": "Resgate até 31/12/2026 (Brasília)",
+      "conditions": "Restrito a estudantes universitários qualificados (+18 anos, verificação anual; inclusive quem teve o teste do AI Pro de 2025 expirado). Resgate até 31/12/2026. Exige forma de pagamento válida na assinatura e gera cobrança automática de R$ 24,99/mês após 1 ano se não cancelar.",
+      "official_url": "https://gemini.google/students/",
+      "sources": [
+        {
+          "title": "Google Gemini — Página oficial para estudantes (Brasil)",
+          "url": "https://gemini.google/br/students/?hl=pt-BR",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "assemblyai-free-50",
+      "name": "AssemblyAI — US$ 50 em créditos grátis (sem cartão)",
+      "provider": "AssemblyAI",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "US$ 50 grátis sem exigir cartão de crédito (~185h de transcrição gravada ou ~333h em streaming), excelente alternativa oficial para Speech-to-Text.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Crédito inicial gratuito de US$ 50 na AssemblyAI para transcrição pré-gravada (até ~185 horas) e streaming em tempo real (até ~333 horas) em 99 idiomas.",
+      "verified_value": "US$ 50 em créditos (~185h gravado / ~333h streaming)",
+      "expires_at": null,
+      "expires_label": "Até esgotar US$ 50 (validade não especificada)",
+      "conditions": "Não exige cartão de crédito para criar conta e transcrever no nível gratuito. Uso além dos créditos gratuitos exige plano pago.",
+      "official_url": "https://www.assemblyai.com/pricing",
+      "sources": [
+        {
+          "title": "AssemblyAI — Página oficial de preços",
+          "url": "https://www.assemblyai.com/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "aws-free-tier-200",
+      "name": "AWS Free Tier — Até US$ 200 em créditos (6 meses)",
+      "provider": "Amazon Web Services (AWS)",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "Até US$ 200 oficiais por 6 meses no Free Plan com trava automática (conta fecha sem cobrança surpresa ao expirar), além de 30+ serviços Always Free.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Novos clientes ganham US$ 100 em créditos na abertura do Free Plan e até mais US$ 100 explorando serviços (como EC2, Lambda, RDS e Amazon Bedrock) por até 6 meses.",
+      "verified_value": "Até US$ 200 (US$ 100 iniciais + US$ 100 em atividades, 6 meses)",
+      "expires_at": null,
+      "expires_label": "6 meses após abertura da conta",
+      "conditions": "Somente para novos clientes AWS. No Free Plan, a conta fecha automaticamente após 6 meses ou ao esgotar os créditos (dados retidos por 90 dias) sem gerar faturas, salvo conversão manual para o Paid Plan.",
+      "official_url": "https://aws.amazon.com/pt/free/",
+      "sources": [
+        {
+          "title": "AWS — Nível gratuito oficial (Brasil)",
+          "url": "https://aws.amazon.com/pt/free/",
+          "type": "oficial"
+        },
+        {
+          "title": "AWS Free Tier — Perguntas frequentes (Free Plan)",
+          "url": "https://aws.amazon.com/free/free-tier-faqs/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "cloudflare-pages-free",
       "name": "Cloudflare Pages (Plano Free)",
       "provider": "Cloudflare",
@@ -295,7 +453,7 @@
       "tier": "A",
       "tier_reason": "Hospedagem estática e Functions permanente sem cartão, com 500 builds/mês e até 100 domínios próprios por projeto.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Hospedagem gratuita na rede global da Cloudflare com 500 builds/mês, 1 build simultâneo, até 20.000 arquivos (25 MiB por arquivo) e até 100 domínios customizados por projeto.",
       "verified_value": "US$ 0 · 500 builds/mês · 100 domínios/projeto",
@@ -399,37 +557,37 @@
       "renewal_alert_at": null
     },
     {
-      "id": "google-ai-plus-estudantes-br",
-      "name": "Google AI Plus — 1 ano grátis para estudantes",
-      "provider": "Google One / Gemini",
-      "category": "assinaturas-ia",
+      "id": "github-student-developer-pack",
+      "name": "GitHub Student Developer Pack — Azure US$ 100 + Copilot + JetBrains",
+      "provider": "GitHub Education",
+      "category": "software-licenca",
       "tier": "A",
-      "tier_reason": "Um ano inteiro oficial de plano pago de IA do Google no Brasil para quem tem vínculo universitário ativo.",
-      "status": "ativo",
+      "tier_reason": "Pacote oficial de alto valor para estudantes verificados (inclui US$ 100 no Azure sem cartão, GitHub Copilot Student grátis e todas as IDEs JetBrains), restrito a comprovação acadêmica.",
+      "status": "permanente",
       "is_new_today": true,
       "in_collection": false,
-      "benefit_summary": "Campanha oficial de 1 ano gratuito do plano Google AI Plus com limites ampliados no Gemini, recursos de estudo e armazenamento em nuvem do Google One.",
-      "verified_value": "12 meses grátis (estudantes elegíveis)",
+      "benefit_summary": "Conjunto oficial de benefícios gratuitos para estudantes universitários verificados, incluindo GitHub Copilot Student, US$ 100 em crédito no Azure for Students (sem cartão) e licença JetBrains All Products Pack.",
+      "verified_value": "US$ 100 Azure + Copilot Student + IDEs JetBrains",
       "expires_at": null,
-      "expires_label": "Enquanto campanha estudantil estiver ativa",
-      "conditions": "Restrito a estudantes universitários elegíveis no Brasil (verificação de matrícula via SheerID; restrições de idade conforme regulamento da conta). Confira cobrança após 12 meses na tela de adesão.",
-      "official_url": "https://gemini.google/students/",
+      "expires_label": "Enquanto mantiver vínculo estudantil",
+      "conditions": "Exige comprovação acadêmica oficial no GitHub Education (estudantes maiores de 18 anos para o benefício do Azure). A antiga oferta da DigitalOcean foi removida do pacote.",
+      "official_url": "https://education.github.com/pack",
       "sources": [
         {
-          "title": "Google Gemini — Página oficial para estudantes",
-          "url": "https://gemini.google/students/",
+          "title": "GitHub Education — Student Developer Pack",
+          "url": "https://education.github.com/pack",
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T15:55:00-03:00",
-      "first_seen_at": "2026-12-27T15:55:00-03:00",
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
       "confidence": "alta",
       "alerts": {
-        "requires_card": "nao_verificado",
-        "auto_renew": "nao_verificado",
+        "requires_card": "nao",
+        "auto_renew": "nao",
         "requires_id_kyc": "sim",
         "works_in_brazil": "sim",
-        "new_user_only": "sim",
+        "new_user_only": "nao",
         "privacy_note": null
       },
       "redeemed_at": null,
@@ -443,7 +601,7 @@
       "tier": "A",
       "tier_reason": "Crédito oficial alto (US$ 300 por 90 dias) com proteção oficial: não cobra nada automaticamente ao terminar.",
       "status": "ativo",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "US$ 300 em créditos oficiais válidos por 90 dias para testar servidores, APIs de IA (Vertex AI) e serviços em nuvem do Google.",
       "verified_value": "US$ 300 (validade de 90 dias)",
@@ -517,7 +675,7 @@
       "tier": "A",
       "tier_reason": "Funciona sem chave de API externa e sem cartão para agentes e tarefas de código, com ressalva importante de privacidade.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Roteador gratuito (kilo-auto/free) que direciona requisições para um conjunto rotativo de modelos grátis na extensão (VS Code/JetBrains), CLI e API Gateway.",
       "verified_value": "US$ 0 (catálogo rotativo de modelos grátis)",
@@ -532,7 +690,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -547,6 +705,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "azure-free-account-200",
+      "name": "Microsoft Azure — US$ 200 em créditos (30 dias)",
+      "provider": "Microsoft Azure",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "US$ 200 oficiais no Brasil com proteção contra gastos (não cobra no cartão ao fim dos 30 dias), além de 20+ serviços grátis por 12 meses e 65+ sempre grátis.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Crédito de US$ 200 para testar serviços do Azure (incluindo Microsoft Foundry, VMs e bancos de dados) por 30 dias, mais 20+ serviços por 12 meses e 65+ serviços sempre gratuitos.",
+      "verified_value": "US$ 200 (validade de 30 dias)",
+      "expires_at": null,
+      "expires_label": "30 dias após ativação",
+      "conditions": "Apenas novos clientes Azure. Exige cartão para verificação (pode ocorrer autorização temporária de US$ 1 estornada). Com proteção contra gastos, os serviços pausam após 30 dias ou término do crédito sem cobrança automática.",
+      "official_url": "https://azure.microsoft.com/pt-br/pricing/purchase-options/azure-account",
+      "sources": [
+        {
+          "title": "Microsoft Azure — Conta gratuita oficial (Brasil)",
+          "url": "https://azure.microsoft.com/pt-br/pricing/purchase-options/azure-account",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "modal-starter-gpu-credits",
       "name": "Modal Starter — US$ 30/mês em créditos",
       "provider": "Modal",
@@ -554,7 +749,7 @@
       "tier": "A",
       "tier_reason": "US$ 30 renovados todo mês em GPU/CPU serverless cobrada por segundo, mas exige cartão válido cadastrado.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Plano Starter (US$ 0/mês base) inclui US$ 30/mês de créditos para Functions e Sandboxes (até 10 GPUs simultâneas e 1 TiB/mês de egresso grátis).",
       "verified_value": "US$ 30/mês (não acumula)",
@@ -626,6 +821,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "opencode-console-free-models",
+      "name": "OpenCode Console — Modelos grátis no OpenCode",
+      "provider": "OpenCode (Anomaly)",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Vários modelos grátis por tempo limitado (incluindo DeepSeek V4.1 Flash 1214, Qwen3.8 Omni Flash, MiMo-V2.6-Flash e Nemotron 3.5), restrito ao cliente OpenCode e com coleta de treino em parte dos modelos.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Modelos de chat gratuitos por tempo limitado no OpenCode Console (DeepSeek V4.1 Flash 1214 Free, Hy4.1 flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning/Super VL Free, Flint 1.1 Free, Jev 1.13 Free e modelos stealth).",
+      "verified_value": "US$ 0 (catálogo temporário gratuito no OpenCode)",
+      "expires_at": null,
+      "expires_label": "Por tempo limitado (sem data fixa divulgada)",
+      "conditions": "Modelos de chat gratuitos exigem uso via cliente OpenCode (outros clientes exigem créditos pagos ou assinatura Go). Alguns modelos podem ter restrição regional (ex.: Muse Ember 1.1).",
+      "official_url": "https://opencode.ai/docs/console/models/",
+      "sources": [
+        {
+          "title": "OpenCode Docs — Console Models (Free models & Privacy)",
+          "url": "https://opencode.ai/docs/console/models/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "DeepSeek V4.1 Flash 1214 Free e Hy4.1 flash Free seguem política zero-retention sem treino; os demais modelos grátis (Big Pickle, Tidepool Alpha, Iceman, Flint 1.1, Nemotron 3.5, MiMo-V2.6-Flash) podem reter e usar dados para melhorar o modelo."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "openrouter-free-models",
       "name": "OpenRouter — Modelos :free",
       "provider": "OpenRouter",
@@ -648,7 +880,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -744,7 +976,7 @@
       "tier": "B",
       "tier_reason": "Dobra na prática os limites de 5 horas e semanais (consumo conta pela metade) na web, desktop, celular e Claude Code, mas exige plano pago e conta criada antes de 21/12/2026.",
       "status": "expirando",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Multiplicador automático de 2x nos limites de uso (cada interação conta metade para o limite de 5h e semanal) em Claude Pro, Max, Ultra, Team e Enterprise por assento.",
       "verified_value": "2x limites de uso (sem desconto na mensalidade)",
@@ -767,6 +999,80 @@
         "auto_renew": "sim",
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "alibaba-model-studio-free-quota",
+      "name": "Alibaba Cloud Model Studio — 1M tokens por modelo (90 dias)",
+      "provider": "Alibaba Cloud",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Cota gratuita oficial de 1 milhão de tokens por modelo na região Singapura, mas muda para cobrança automática pay-as-you-go se não ativar 'Free Quota Only'.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Novos usuários que ativam o Model Studio na região Singapura recebem cota gratuita independente de 1.000.000 tokens por modelo elegível (como família Qwen) válida por 90 dias.",
+      "verified_value": "1M tokens por modelo (validade de 90 dias)",
+      "expires_at": null,
+      "expires_label": "90 dias após ativação no Model Studio",
+      "conditions": "Válido apenas na região Singapura; exige cadastro completo antes de ativar. ATENÇÃO: o modo 'Free Quota Only' vem DESATIVADO por padrão — ative por modelo no painel para evitar cobrança pay-as-you-go automática ao esgotar ou expirar a cota.",
+      "official_url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+      "sources": [
+        {
+          "title": "Alibaba Cloud Docs — Model Studio Free quota for new users",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "cartesia-free-tier",
+      "name": "Cartesia — 20 mil créditos/mês de voz (TTS/STT)",
+      "provider": "Cartesia",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Plano gratuito recorrente todo mês com vozes Sonic TTS e Ink STT (~27 min TTS ou ~1h51 STT), porém restrito a testes sem licença comercial.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Free (US$ 0/mês) com 20.000 créditos mensais para TTS (Sonic-3.6, ~27 min/mês) e STT (Ink-2, ~1h51/mês), além de US$ 1/mês pré-pago para agentes de voz.",
+      "verified_value": "20.000 créditos/mês + US$ 1/mês agentes",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Uso apenas não comercial no plano Free (licença comercial e clonagem instantânea de voz começam no plano Pro de US$ 5/mês).",
+      "official_url": "https://cartesia.ai/pricing",
+      "sources": [
+        {
+          "title": "Cartesia — Página oficial de preços",
+          "url": "https://cartesia.ai/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -818,7 +1124,7 @@
       "tier": "B",
       "tier_reason": "Teste oficial valioso, mas exige cartão e renova cobrando R$ 130/mês por assento se esquecer de cancelar.",
       "status": "ativo",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Campanha pontual de 1 mês grátis no plano ChatGPT Business para novos workspaces e contas elegíveis (confira se aparece R$ 0,00 no checkout).",
       "verified_value": "1 mês grátis (depois R$ 130/mês por usuário)",
@@ -855,7 +1161,7 @@
       "tier": "B",
       "tier_reason": "Valor altíssimo (6 meses de Claude Ultra sem custo e sem cobrança automática para contas grátis), mas exige critérios altos de contribuição open source e aprovação manual.",
       "status": "ativo",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "6 meses gratuitos de Claude Ultra para mantenedores de pacotes, core contributors e contribuidores ativos de projetos open source aprovados na inscrição.",
       "verified_value": "6 meses grátis de Claude Ultra",
@@ -934,7 +1240,7 @@
       "tier": "B",
       "tier_reason": "Bom para protótipos em nuvem sem cartão inicial, porém exige reiniciar o Studio CPU após 4h e armazenamento acima de 10 GB é cobrado.",
       "status": "permanente",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Inclui 1 Studio gratuito de 4 CPUs (4h contínuas sem custo antes de reiniciar), 10 GB grátis permanentes e créditos promocionais iniciais para testar GPU.",
       "verified_value": "1 Studio CPU + 10 GB grátis + créditos iniciais",
@@ -958,6 +1264,48 @@
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "ovhcloud-public-cloud-200",
+      "name": "OVHcloud Public Cloud — US$ 200 em créditos (1 mês)",
+      "provider": "OVHcloud",
+      "category": "gpu-nuvem",
+      "tier": "B",
+      "tier_reason": "Crédito oficial de US$ 200 para o primeiro projeto Public Cloud (inclui acesso à infraestrutura e AI Endpoints), mas dura apenas 1 mês e passa a cobrar automaticamente no método padrão após acabar.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Voucher oficial de US$ 200 válido por 1 mês no primeiro projeto Public Cloud da OVHcloud, além de acesso ao catálogo AI Endpoints (400 req/min por projeto com chave de API).",
+      "verified_value": "US$ 200 (validade de 1 mês)",
+      "expires_at": null,
+      "expires_label": "1 mês após criação do 1º projeto",
+      "conditions": "Válido apenas para o primeiro projeto Public Cloud do usuário. Após consumir os US$ 200 ou encerrar 1 mês, o uso passa a ser cobrado automaticamente no método de pagamento cadastrado.",
+      "official_url": "https://www.ovhcloud.com/en/public-cloud/free-trial/",
+      "sources": [
+        {
+          "title": "OVHcloud — Public Cloud Free Trial (US$ 200)",
+          "url": "https://www.ovhcloud.com/en/public-cloud/free-trial/",
+          "type": "oficial"
+        },
+        {
+          "title": "OVHcloud — AI Endpoints",
+          "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
         "privacy_note": null
       },
       "redeemed_at": null,
@@ -1013,7 +1361,7 @@
       "tier": "B",
       "tier_reason": "Crédito oficial alto de nuvem, porém dura só 30 dias, exige cartão válido e cobra por hora após expirar.",
       "status": "ativo",
-      "is_new_today": true,
+      "is_new_today": false,
       "in_collection": false,
       "benefit_summary": "Códigos oficiais de boas-vindas para contas novas: FLYTWOHUNDRED (US$ 200) e FLY300VULTR (US$ 300), válidos em instâncias Cloud Compute e produtos selecionados.",
       "verified_value": "US$ 200–300 (validade de 30 dias)",
