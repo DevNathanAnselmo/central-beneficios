@@ -65,6 +65,24 @@
       "id": "gog-memoria-dez2026",
       "event": "suppressed_by_urgent",
       "sent_at": "2026-12-28T08:05:15-03:00"
+    },
+    {
+      "key": "epic-alien-isolation-dez2026::expiring_24h::2026-12-29",
+      "id": "epic-alien-isolation-dez2026",
+      "event": "expiring_24h",
+      "sent_at": "2026-12-28T14:05:21-03:00"
+    },
+    {
+      "key": "epic-alien-isolation-dez2026::tier_s_new",
+      "id": "epic-alien-isolation-dez2026",
+      "event": "suppressed_by_urgent",
+      "sent_at": "2026-12-28T14:05:21-03:00"
+    },
+    {
+      "key": "you-com-api-100-credits::tier_s_new",
+      "id": "you-com-api-100-credits",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-28T14:05:21-03:00"
     }
   ]
 }

@@ -3,73 +3,31 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-28T08:10:00-03:00",
-    "total_verified": 36,
-    "notes": "Patrulha matinal 28/12/2026 (08:00 BRT): adicionado giveaway de 24h Memoria na GOG (até 11:00 BRT hoje), créditos oficiais AWS (até US$ 200/6m), Microsoft Azure (US$ 200/30d), OVHcloud (US$ 200/1m), AssemblyAI (US$ 50 sem cartão), GitHub Student Developer Pack, OpenCode Console (modelos grátis temporários), Alibaba Cloud Model Studio (1M tokens/modelo) e Cartesia (20k/mês). Atualizado Google AI Plus Estudantes BR com prazo oficial de resgate até 31/12/2026 e aviso de renovação."
+    "last_patrol_at": "2026-12-28T14:12:00-03:00",
+    "total_verified": 40,
+    "notes": "Patrulha vespertina 28/12/2026 (14:00 BRT): arquivados Memoria (GOG) e Monument Valley 3 (Epic) após encerramento; adicionado Alien: Isolation grátis 24h na Epic Games Store (até 29/12 13:00 BRT), You.com API (US$ 100 sem cartão + 100 buscas/dia MCP), Nebius AI Builder Program (US$ 25 AI Cloud + US$ 25 Token Factory + parceiros sem cartão), Figma for Education (Professional grátis), Render (cupom GITPUSH2027 de US$ 15 até 03/01/2027) e ElevenLabs Free (10k créditos/mês)."
   },
   "benefits": [
     {
-      "id": "gog-memoria-dez2026",
-      "name": "Memoria grátis na GOG.COM (sem DRM)",
-      "provider": "GOG.COM",
-      "category": "software-licenca",
-      "tier": "S",
-      "tier_reason": "Jogo pago completo (R$ 24,99) resgatado para sempre sem DRM, sem cartão e sem renovação automática, encerrando hoje às 11:00.",
-      "status": "expirando",
-      "is_new_today": true,
-      "in_collection": false,
-      "benefit_summary": "Resgate gratuito e definitivo (sem DRM) do jogo de aventura Memoria através do banner de giveaway na página inicial da GOG durante a promoção de inverno.",
-      "verified_value": "R$ 24,99 (grátis por tempo limitado)",
-      "expires_at": "2026-12-28T11:00:59-03:00",
-      "expires_label": "Até 28/12/2026 11:00 (Brasília)",
-      "conditions": "Resgate obrigatório pelo banner de giveaway na página inicial da GOG (https://www.gog.com/en/) antes de 28/12/2026 às 11:00 (Brasília). Ao resgatar, aceita e-mails promocionais da GOG (pode cancelar depois nas configurações).",
-      "official_url": "https://www.gog.com/en/game/memoria",
-      "sources": [
-        {
-          "title": "GOG.COM — Memoria",
-          "url": "https://www.gog.com/en/game/memoria",
-          "type": "oficial"
-        },
-        {
-          "title": "GOG.COM — Banner oficial do giveaway",
-          "url": "https://www.gog.com/en/",
-          "type": "oficial"
-        }
-      ],
-      "last_verified_at": "2026-12-28T08:10:00-03:00",
-      "first_seen_at": "2026-12-28T08:10:00-03:00",
-      "confidence": "alta",
-      "alerts": {
-        "requires_card": "nao",
-        "auto_renew": "nao",
-        "requires_id_kyc": "nao",
-        "works_in_brazil": "sim",
-        "new_user_only": "nao",
-        "privacy_note": "O resgate do giveaway inscreve a conta na newsletter promocional da GOG (cancelável posteriormente nas preferências)."
-      },
-      "redeemed_at": null,
-      "renewal_alert_at": null
-    },
-    {
-      "id": "epic-monument-valley-3-dez2026",
-      "name": "Monument Valley 3 grátis na Epic Games Store",
+      "id": "epic-alien-isolation-dez2026",
+      "name": "Alien: Isolation grátis na Epic Games Store",
       "provider": "Epic Games Store",
       "category": "software-licenca",
       "tier": "S",
-      "tier_reason": "Jogo pago resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
+      "tier_reason": "Jogo completo de survival horror (US$ 39,99) resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
       "status": "expirando",
-      "is_new_today": false,
+      "is_new_today": true,
       "in_collection": false,
-      "benefit_summary": "Resgate definitivo do jogo de quebra-cabeça Monument Valley 3 na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
-      "verified_value": "US$ 14,99 (grátis por 24h)",
-      "expires_at": "2026-12-28T13:00:00-03:00",
-      "expires_label": "Até 28/12/2026 13:00 (Brasília)",
-      "conditions": "Precisa resgatar antes de 28/12/2026 às 13:00 (Brasília) para manter para sempre na biblioteca.",
-      "official_url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
+      "benefit_summary": "Resgate gratuito e definitivo do jogo Alien: Isolation na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
+      "verified_value": "US$ 39,99 (grátis por 24h)",
+      "expires_at": "2026-12-29T13:00:00-03:00",
+      "expires_label": "Até 29/12/2026 13:00 (Brasília)",
+      "conditions": "Resgate obrigatório antes de 29/12/2026 às 13:00 (Brasília) para manter o jogo base para sempre na biblioteca Epic Games.",
+      "official_url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
       "sources": [
         {
-          "title": "Epic Games Store — Monument Valley 3",
-          "url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
+          "title": "Epic Games Store — Alien: Isolation",
+          "url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
           "type": "oficial"
         },
         {
@@ -78,8 +36,8 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T08:10:00-03:00",
-      "first_seen_at": "2026-12-27T15:34:36-03:00",
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "first_seen_at": "2026-12-28T14:12:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
@@ -120,7 +78,7 @@
           "type": "comunidade"
         }
       ],
-      "last_verified_at": "2026-12-27T11:16:00-03:00",
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "media",
       "alerts": {
@@ -282,6 +240,48 @@
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "you-com-api-100-credits",
+      "name": "You.com API — US$ 100 em créditos grátis (sem cartão)",
+      "provider": "You.com",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "US$ 100 em créditos oficiais de API (busca web, extração e pesquisa para agentes) sem cartão de crédito e sem renovação automática, além de 100 buscas/dia grátis via MCP.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Contas novas recebem US$ 10 no cadastro e mais US$ 90 ao verificar a conta (total US$ 100) para Web Search, Extract, Answer e Research APIs, além de 100 consultas/dia grátis no servidor MCP sem chave.",
+      "verified_value": "US$ 100 em créditos (90 dias) + 100 buscas/dia MCP",
+      "expires_at": null,
+      "expires_label": "90 dias após concessão do crédito (MCP contínuo)",
+      "conditions": "Sem cartão de crédito e sem renovação automática. Os US$ 100 em créditos expiram em 90 dias. A cota de 100 buscas/dia via MCP dispensa conta e chave. Já o Inference Router de LLMs exige e-mail corporativo e cartão para créditos iniciais.",
+      "official_url": "https://you.com/docs/administration/billing",
+      "sources": [
+        {
+          "title": "You.com Docs — Administration & Billing",
+          "url": "https://you.com/docs/administration/billing",
+          "type": "oficial"
+        },
+        {
+          "title": "You.com — Web Search API Pricing",
+          "url": "https://you.com/pricing/web-search-apis",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "first_seen_at": "2026-12-28T14:12:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
         "privacy_note": null
       },
       "redeemed_at": null,
@@ -520,6 +520,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "figma-education-free",
+      "name": "Figma for Education — Plano Professional grátis",
+      "provider": "Figma",
+      "category": "software-licenca",
+      "tier": "A",
+      "tier_reason": "Acesso 100% gratuito ao plano Figma Professional (com ferramentas de IA, Dev Mode, FigJam e Slides) sem cartão, restrito à comprovação estudantil ou docente.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Estudantes (13+ anos) e educadores verificados recebem acesso gratuito ao plano Figma Professional, incluindo Figma Design, Figma Make (IA), Dev Mode, FigJam, Figma Motion e Slides.",
+      "verified_value": "100% grátis (Figma Professional + IA)",
+      "expires_at": null,
+      "expires_label": "Enquanto mantiver vínculo educacional verificado",
+      "conditions": "Exige comprovação de matrícula ou docência em instituição de ensino superior, ensino médio, técnico ou bootcamp/academia estruturada via https://www.figma.com/education/apply.",
+      "official_url": "https://www.figma.com/education/",
+      "sources": [
+        {
+          "title": "Figma — Figma for Education",
+          "url": "https://www.figma.com/education/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "first_seen_at": "2026-12-28T14:12:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "github-copilot-free",
       "name": "GitHub Copilot Free",
       "provider": "GitHub",
@@ -690,7 +727,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -773,6 +810,43 @@
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "nebius-ai-builder-program",
+      "name": "Nebius AI Builder — US$ 50 Nebius + US$ 75 parceiros (sem cartão)",
+      "provider": "Nebius",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "US$ 25 para GPUs no AI Cloud + US$ 25 para inferência no Token Factory sem cartão de crédito, mais créditos de parceiros (Tavily e Toloka) sujeitos à elegibilidade.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Programa gratuito para desenvolvedores de IA que libera US$ 25 em créditos no Nebius AI Cloud (GPUs Spot), US$ 25 no Nebius Token Factory (API OpenAI-compatível), US$ 25 na Tavily e US$ 50 na Toloka.",
+      "verified_value": "US$ 50 Nebius (AI Cloud + Token Factory) + US$ 75 parceiros",
+      "expires_at": null,
+      "expires_label": "Programa contínuo (validade não especificada)",
+      "conditions": "Não exige cartão de crédito para os US$ 25 de AI Cloud; basta verificar e-mail e descrever o projeto em construção. Ofertas de parceiros (Tavily e Toloka) dependem de elegibilidade, disponibilidade e termos de cada parceiro.",
+      "official_url": "https://dev.nebius.com/builders",
+      "sources": [
+        {
+          "title": "Nebius — AI Builder Program",
+          "url": "https://dev.nebius.com/builders",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "first_seen_at": "2026-12-28T14:12:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
         "privacy_note": null
       },
       "redeemed_at": null,
@@ -880,7 +954,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -962,6 +1036,43 @@
         "auto_renew": "nao",
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "render-holiday-15-credits",
+      "name": "Render — US$ 15 em créditos de fim de ano (GITPUSH2027)",
+      "provider": "Render",
+      "category": "hospedagem-dominio",
+      "tier": "B",
+      "tier_reason": "Cupom oficial de US$ 15 para Web Services, Postgres e Sandboxes, porém exige cartão no Billing e cobra automaticamente o excedente ou após 2 meses.",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Promoção de fim de ano da Render que concede US$ 15 em créditos válidos por 2 meses ao aplicar o código GITPUSH2027 em workspaces novos ou no plano gratuito.",
+      "verified_value": "US$ 15 em créditos (validade de 2 meses)",
+      "expires_at": "2027-01-03T04:59:59-03:00",
+      "expires_label": "Resgate até 03/01/2027 04:59 (Brasília)",
+      "conditions": "Limite de 1 resgate por pessoa e estoque total limitado (prazo oficial: 02/01/2027 23:59 PT). Exige adicionar método de pagamento em Billing antes de aplicar o código GITPUSH2027. Uso acima de US$ 15 ou após 2 meses é cobrado automaticamente no cartão.",
+      "official_url": "https://render.com/blog/git-push-into-2027",
+      "sources": [
+        {
+          "title": "Render Blog — git push into 2027 with $15 in Render credits",
+          "url": "https://render.com/blog/git-push-into-2027",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "first_seen_at": "2026-12-28T14:12:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": null
       },
@@ -1233,6 +1344,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "elevenlabs-free-tier",
+      "name": "ElevenLabs — 10 mil créditos/mês grátis (TTS/STT/SFX)",
+      "provider": "ElevenLabs",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Plano Free permanente sem cartão com 10.000 créditos mensais para voz, transcrição e efeitos sonoros, porém restrito a uso não comercial.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano gratuito recorrente (US$ 0/mês) com 10.000 créditos mensais para Text-to-Speech, Speech-to-Text, Sound Effects, Voice Design e geração de música/imagem.",
+      "verified_value": "10.000 créditos/mês (US$ 0)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Uso apenas não comercial no plano Free (sem clonagem instantânea). Campanha paralela de fim de ano oferece o 1º mês do plano Starter (30k créditos + licença comercial) por US$ 1 até 12/01/2027 (renova a US$ 6/mês depois).",
+      "official_url": "https://elevenlabs.io/pricing",
+      "sources": [
+        {
+          "title": "ElevenLabs — Página oficial de preços",
+          "url": "https://elevenlabs.io/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "first_seen_at": "2026-12-28T14:12:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "lightning-ai-free-studio",
       "name": "Lightning AI Studios (Plano Free)",
       "provider": "Lightning AI",
@@ -1415,6 +1563,90 @@
       ],
       "last_verified_at": "2026-12-27T11:16:00-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "gog-memoria-dez2026",
+      "name": "Memoria grátis na GOG.COM (sem DRM)",
+      "provider": "GOG.COM",
+      "category": "software-licenca",
+      "tier": "S",
+      "tier_reason": "Jogo pago completo (R$ 24,99) resgatado para sempre sem DRM, sem cartão e sem renovação automática, encerrando hoje às 11:00.",
+      "status": "arquivado",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Resgate gratuito e definitivo (sem DRM) do jogo de aventura Memoria através do banner de giveaway na página inicial da GOG durante a promoção de inverno.",
+      "verified_value": "R$ 24,99 (grátis por tempo limitado)",
+      "expires_at": "2026-12-28T11:00:59-03:00",
+      "expires_label": "Até 28/12/2026 11:00 (Brasília)",
+      "conditions": "Resgate obrigatório pelo banner de giveaway na página inicial da GOG (https://www.gog.com/en/) antes de 28/12/2026 às 11:00 (Brasília). Ao resgatar, aceita e-mails promocionais da GOG (pode cancelar depois nas configurações).",
+      "official_url": "https://www.gog.com/en/game/memoria",
+      "sources": [
+        {
+          "title": "GOG.COM — Memoria",
+          "url": "https://www.gog.com/en/game/memoria",
+          "type": "oficial"
+        },
+        {
+          "title": "GOG.COM — Banner oficial do giveaway",
+          "url": "https://www.gog.com/en/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-28T08:10:00-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": "O resgate do giveaway inscreve a conta na newsletter promocional da GOG (cancelável posteriormente nas preferências)."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "epic-monument-valley-3-dez2026",
+      "name": "Monument Valley 3 grátis na Epic Games Store",
+      "provider": "Epic Games Store",
+      "category": "software-licenca",
+      "tier": "S",
+      "tier_reason": "Jogo pago resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
+      "status": "arquivado",
+      "is_new_today": false,
+      "in_collection": false,
+      "benefit_summary": "Resgate definitivo do jogo de quebra-cabeça Monument Valley 3 na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
+      "verified_value": "US$ 14,99 (grátis por 24h)",
+      "expires_at": "2026-12-28T13:00:00-03:00",
+      "expires_label": "Até 28/12/2026 13:00 (Brasília)",
+      "conditions": "Precisa resgatar antes de 28/12/2026 às 13:00 (Brasília) para manter para sempre na biblioteca.",
+      "official_url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
+      "sources": [
+        {
+          "title": "Epic Games Store — Monument Valley 3",
+          "url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
+          "type": "oficial"
+        },
+        {
+          "title": "Epic Games Store — Jogos Grátis (Brasil)",
+          "url": "https://store.epicgames.com/pt-BR/free-games",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "first_seen_at": "2026-12-27T15:34:36-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
