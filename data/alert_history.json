@@ -83,6 +83,12 @@
       "id": "you-com-api-100-credits",
       "event": "tier_s_new",
       "sent_at": "2026-12-28T14:05:21-03:00"
+    },
+    {
+      "key": "exa-ai-starter-free::tier_s_new",
+      "id": "exa-ai-starter-free",
+      "event": "tier_s_new",
+      "sent_at": "2026-12-28T20:08:05-03:00"
     }
   ]
 }

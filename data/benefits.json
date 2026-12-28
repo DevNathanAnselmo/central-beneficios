@@ -3,9 +3,9 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-28T14:12:00-03:00",
-    "total_verified": 40,
-    "notes": "Patrulha vespertina 28/12/2026 (14:00 BRT): arquivados Memoria (GOG) e Monument Valley 3 (Epic) após encerramento; adicionado Alien: Isolation grátis 24h na Epic Games Store (até 29/12 13:00 BRT), You.com API (US$ 100 sem cartão + 100 buscas/dia MCP), Nebius AI Builder Program (US$ 25 AI Cloud + US$ 25 Token Factory + parceiros sem cartão), Figma for Education (Professional grátis), Render (cupom GITPUSH2027 de US$ 15 até 03/01/2027) e ElevenLabs Free (10k créditos/mês)."
+    "last_patrol_at": "2026-12-28T20:07:58-03:00",
+    "total_verified": 48,
+    "notes": "Patrulha noturna 28/12/2026 (20:00 BRT): reconfirmados Alien: Isolation (24h até 29/12 13:00 BRT), Sybil, OpenRouter, Kilo, Google AI Plus Estudantes, Claude 2x e Render; adicionados Exa AI (US$ 10/mês + US$ 10 bônus sem cartão), Oracle Cloud Free Trial (US$ 300/30 dias sem cobrança automática), AMD AI Developer Program (US$ 100 GPU MI300X), Tavily (1k créditos/mês), Firecrawl (1k créditos/mês), JetBrains Junie Lite (grátis até 31/12/2026), ChatGPT Go via Nubank Brasil (1 a 12 meses) e Perplexity Pro via Vivo Valoriza (6 a 12 meses)."
   },
   "benefits": [
     {
@@ -36,7 +36,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
       "first_seen_at": "2026-12-28T14:12:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -78,7 +78,7 @@
           "type": "comunidade"
         }
       ],
-      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "media",
       "alerts": {
@@ -125,6 +125,48 @@
         "works_in_brazil": "nao_verificado",
         "new_user_only": "sim",
         "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "exa-ai-starter-free",
+      "name": "Exa AI — US$ 10/mês + US$ 10 bônus em créditos de API",
+      "provider": "Exa",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "US$ 10 por mês recorrentes (~2.500 buscas Lite/mês) mais US$ 10 de bônus de onboarding sem cartão e sem renovação automática, com acesso a busca web, extração, Research e MCP.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Starter gratuito com US$ 10 mensais em créditos (cerca de 2.500 buscas Lite/mês) e US$ 10 de bônus único no onboarding, cobrindo Search, Contents, Agent e MCP (sem Snapshot).",
+      "verified_value": "US$ 10/mês + US$ 10 bônus (~2.500 buscas/mês)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal; bônus único)",
+      "conditions": "A página oficial de preços informa não exigir método de pagamento no plano Starter (o arquivo llms.txt observa que verificação eventual de cartão pode ser solicitada sem cobrança). Exclui Exa Snapshot; sem renovação automática.",
+      "official_url": "https://exa.ai/pricing",
+      "sources": [
+        {
+          "title": "Exa — Página oficial de preços",
+          "url": "https://exa.ai/pricing",
+          "type": "oficial"
+        },
+        {
+          "title": "Exa — llms.txt oficial",
+          "url": "https://exa.ai/llms.txt",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "Na política de privacidade da Exa, dados de consulta podem ser usados para melhorar produtos e treinar modelos (Zero Data Retention só no plano Growth pago)."
       },
       "redeemed_at": null,
       "renewal_alert_at": null
@@ -352,7 +394,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
       "first_seen_at": "2026-12-27T15:55:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -360,6 +402,85 @@
         "auto_renew": "sim",
         "requires_id_kyc": "sim",
         "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "jetbrains-junie-lite-free",
+      "name": "JetBrains Junie Lite — Agente de código IA grátis",
+      "provider": "JetBrains",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "Agente oficial de programação da JetBrains gratuito em qualquer conta JetBrains sem cartão de crédito (IDE Air, CLI e CI/CD), porém com oferta listada no FAQ até 31/12/2026.",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Acesso gratuito ao modelo Junie Lite no agente de código Junie dentro das IDEs JetBrains (Air), no terminal (CLI), GitHub Actions e GitLab CI/CD sem precisar de cartão.",
+      "verified_value": "US$ 0 (Junie Lite grátis até 31/12/2026)",
+      "expires_at": "2026-12-31T23:59:59-03:00",
+      "expires_label": "Até 31/12/2026 (FAQ oficial)",
+      "conditions": "Não exige cartão; basta conta JetBrains gratuita. O FAQ oficial informa que termos e modelos podem mudar e que a oferta vale até 31/12/2026. Modelos de ponta exigem créditos ou chave própria (BYOK).",
+      "official_url": "https://junie.jetbrains.com/",
+      "sources": [
+        {
+          "title": "JetBrains — Página oficial do Junie",
+          "url": "https://junie.jetbrains.com/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "No modo Junie Lite, o código é enviado aos servidores da JetBrains sob os termos do JetBrains AI (para rodar localmente sem envio externo, há o modo Junie Local)."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "amd-ai-developer-cloud-100",
+      "name": "AMD AI Developer Program — US$ 100 em GPU MI300X",
+      "provider": "AMD",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "US$ 100 em créditos oficiais para GPUs AMD Instinct MI300X (192 GB VRAM) mediante adesão gratuita ao programa de desenvolvedores da AMD, com bônus de treinamento.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Membros do AMD AI Developer Program recebem US$ 100 em créditos no AMD Developer Cloud para prototipagem em GPUs Instinct MI300X (192 GB VRAM), além de 1 mês de cursos DeepLearning.AI e acesso ao Token Lab.",
+      "verified_value": "US$ 100 em créditos GPU (MI300X)",
+      "expires_at": null,
+      "expires_label": "Programa contínuo (termos no resgate)",
+      "conditions": "Cadastro gratuito no AMD AI Developer Program. Sujeito aos termos e aprovação do benefício na aba Member Perks.",
+      "official_url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+      "sources": [
+        {
+          "title": "AMD — AMD Developer Cloud",
+          "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+          "type": "oficial"
+        },
+        {
+          "title": "AMD — AI Developer Program",
+          "url": "https://developer.amd.com/ai-developer-program/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
         "new_user_only": "sim",
         "privacy_note": null
       },
@@ -557,6 +678,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "firecrawl-free-plan",
+      "name": "Firecrawl — 1.000 créditos/mês grátis (sem cartão)",
+      "provider": "Firecrawl",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "1.000 créditos mensais permanentes sem cartão para raspagem limpa em Markdown/JSON e busca web voltada a LLMs, sem cobrança automática.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Free recorrente (US$ 0/mês) com 1.000 créditos mensais (até 1.000 páginas raspadas ou 500 buscas) e até 2 requisições simultâneas.",
+      "verified_value": "1.000 créditos/mês (US$ 0)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Sem cartão de crédito e sem acúmulo de créditos não usados para o mês seguinte. Rate limits baixos e até 2 requisições concorrentes.",
+      "official_url": "https://www.firecrawl.dev/pricing",
+      "sources": [
+        {
+          "title": "Firecrawl — Página oficial de preços",
+          "url": "https://www.firecrawl.dev/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "github-copilot-free",
       "name": "GitHub Copilot Free",
       "provider": "GitHub",
@@ -727,7 +885,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -954,7 +1112,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1006,6 +1164,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "oracle-cloud-300-trial",
+      "name": "Oracle Cloud Free Trial — US$ 300 em créditos (30 dias)",
+      "provider": "Oracle Cloud",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "US$ 300 oficiais válidos por 30 dias no Brasil em serviços OCI, sem cobrança automática ao terminar (a conta apenas segue na camada Always Free).",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Crédito de avaliação gratuita de US$ 300 por 30 dias para testar servidores, bancos de dados e serviços da Oracle Cloud Infrastructure, somado aos recursos Always Free.",
+      "verified_value": "US$ 300 em créditos (validade de 30 dias)",
+      "expires_at": null,
+      "expires_label": "30 dias após abertura da conta",
+      "conditions": "Disponível no Brasil; exige cartão válido e verificação de identidade na abertura da conta. Após 30 dias, não há cobrança automática: a conta segue apenas com os recursos Always Free, salvo upgrade manual para Pay As You Go.",
+      "official_url": "https://www.oracle.com/br/cloud/free/",
+      "sources": [
+        {
+          "title": "Oracle Cloud Brasil — Modo Gratuito oficial",
+          "url": "https://www.oracle.com/br/cloud/free/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "nao",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "sambanova-cloud-free",
       "name": "SambaNova Cloud (Free Tier)",
       "provider": "SambaNova",
@@ -1043,6 +1238,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "tavily-researcher-free",
+      "name": "Tavily — 1.000 créditos/mês grátis para busca de agentes",
+      "provider": "Tavily",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Cota mensal recorrente sem cartão (1.000 créditos/mês para Search, Extract, Crawl e Research) amplamente usada em agentes de IA, sem cobrança automática.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Researcher gratuito com 1.000 créditos de API por mês (equivalente a 1.000 buscas básicas ou 500 avançadas) para busca web em tempo real, extração de conteúdo e pesquisa para agentes.",
+      "verified_value": "1.000 créditos/mês (US$ 0)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Não exige cartão de crédito. Ao consumir os 1.000 créditos do mês, as chamadas param até a renovação mensal ou contratação manual de plano pago.",
+      "official_url": "https://docs.tavily.com/documentation/api-credits",
+      "sources": [
+        {
+          "title": "Tavily Docs — Credits & Pricing",
+          "url": "https://docs.tavily.com/documentation/api-credits",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "render-holiday-15-credits",
       "name": "Render — US$ 15 em créditos de fim de ano (GITPUSH2027)",
       "provider": "Render",
@@ -1065,7 +1297,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T14:12:00-03:00",
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
       "first_seen_at": "2026-12-28T14:12:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1102,7 +1334,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-27T15:34:36-03:00",
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
       "first_seen_at": "2026-12-27T15:34:36-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1257,6 +1489,53 @@
         "requires_card": "sim",
         "auto_renew": "sim",
         "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "chatgpt-go-nubank-brasil",
+      "name": "ChatGPT Go — 1 a 12 meses grátis para clientes Nubank",
+      "provider": "OpenAI / Nubank",
+      "category": "assinaturas-ia",
+      "tier": "B",
+      "tier_reason": "Benefício oficial relevante no Brasil (até 12 meses grátis no Ultravioleta), mas restrito a clientes Nubank, sujeito a estoque limitado e com renovação automática paga (R$ 39,99/mês).",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Parceria OpenAI + Nubank no Brasil concedendo 1 mês grátis de ChatGPT Go (clientes Nubank padrão sem histórico pago), 3 meses (Nubank+) ou 1 ano (Nubank Ultravioleta), com 10x mais mensagens e geração de imagens.",
+      "verified_value": "1, 3 ou 12 meses grátis (depois R$ 39,99/mês)",
+      "expires_at": null,
+      "expires_label": "Enquanto durarem os estoques (resgate no app Nu)",
+      "conditions": "Exige conta Nubank no Brasil e resgate do cupom no aplicativo do Nu antes de concluir no site do ChatGPT. O período de 1 mês vale apenas para quem nunca assinou plano pago do ChatGPT. Renova automaticamente a R$ 39,99/mês no cartão se não cancelar antes.",
+      "official_url": "https://nu.com/pt/sala-de-imprensa/consumidores/nubank-destaca-beneficios-do-chatgpt-go-em-nova-campanha",
+      "sources": [
+        {
+          "title": "Nubank Sala de Imprensa — Campanha ChatGPT Go no Brasil",
+          "url": "https://nu.com/pt/sala-de-imprensa/consumidores/nubank-destaca-beneficios-do-chatgpt-go-em-nova-campanha",
+          "type": "oficial"
+        },
+        {
+          "title": "Nubank Sala de Imprensa — Parceria OpenAI e Nubank",
+          "url": "https://nu.com/pt/sala-de-imprensa/companhia/openai-lanca-chatgpt-go-no-brasil-e-faz-parceria-com-o-nubank-para-oferecer-beneficios-exclusivos",
+          "type": "oficial"
+        },
+        {
+          "title": "OpenAI — Introducing ChatGPT Go",
+          "url": "https://openai.com/index/introducing-chatgpt-go/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "sim",
         "works_in_brazil": "sim",
         "new_user_only": "sim",
         "privacy_note": null
@@ -1454,6 +1733,48 @@
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "nao_verificado",
         "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "perplexity-pro-vivo-valoriza",
+      "name": "Perplexity Pro — Até 12 meses grátis via Vivo Valoriza",
+      "provider": "Perplexity / Vivo",
+      "category": "assinaturas-ia",
+      "tier": "B",
+      "tier_reason": "Assinatura de alto valor acessível no Brasil pelo App Vivo, mas restrita a clientes com plano elegível da operadora e com termos de renovação não verificados diretamente na página bloqueada.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Clientes Vivo elegíveis no programa Vivo Valoriza (pós-pago, controle, Vivo Fibra/Total, Easy Lite e pré-pago com recarga qualificada) podem resgatar cupom de 6 a 12 meses grátis do Perplexity Pro no App Vivo.",
+      "verified_value": "6 a 12 meses grátis de Perplexity Pro",
+      "expires_at": null,
+      "expires_label": "Conforme elegibilidade vigente no App Vivo",
+      "conditions": "Exige linha ou serviço Vivo elegível e resgate de código promocional dentro do App Vivo > Benefícios > Vivo Valoriza. Detalhes de cobrança após o período e elegibilidade de renovação devem ser conferidos no checkout da Perplexity.",
+      "official_url": "https://www.telefonica.com.br/o-que-fazemos/nossos-negocios/para-voce/inteligencia-artificial-clientes-vivo",
+      "sources": [
+        {
+          "title": "Telefônica Brasil — IA para clientes Vivo (Perplexity Pro)",
+          "url": "https://www.telefonica.com.br/o-que-fazemos/nossos-negocios/para-voce/inteligencia-artificial-clientes-vivo",
+          "type": "oficial"
+        },
+        {
+          "title": "Vivo — Programa Vivo Valoriza",
+          "url": "https://vivo.com.br/para-voce/encontre-a-vivo/vivo-valoriza",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "first_seen_at": "2026-12-28T20:07:58-03:00",
+      "confidence": "media",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao_verificado",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao_verificado",
         "privacy_note": null
       },
       "redeemed_at": null,
