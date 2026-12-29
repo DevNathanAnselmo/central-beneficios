@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-29T08:00:12-03:00",
+  "collected_at": "2026-12-29T14:00:12-03:00",
   "source": "antigravity",
   "openrouter": {
     "ok": true,
@@ -33,16 +33,22 @@
     "ok": true,
     "active_free_games": [
       {
-        "title": "Alien: Isolation",
-        "end_at": "2026-12-29T13:00:00-03:00",
+        "title": "The Survivalists",
+        "end_at": "2026-12-30T13:00:00-03:00",
         "url": "https://store.epicgames.com/pt-BR/free-games",
-        "slug": "alien-isolation"
+        "slug": "the-survivalists-a43bfc"
       }
     ]
   },
   "github_free_llm": {
     "ok": true,
     "recent_commits": [
+      {
+        "repo": "open-free-llm-api/awesome-freellm-apis",
+        "sha": "29d69c4",
+        "date": "2026-12-29T11:29:09Z",
+        "message": "chore: sync README from freellm.net data [skip ci]"
+      },
       {
         "repo": "open-free-llm-api/awesome-freellm-apis",
         "sha": "14533d1",
@@ -54,19 +60,13 @@
         "sha": "6d97952",
         "date": "2026-12-28T12:09:16Z",
         "message": "chore: sync README from freellm.net data [skip ci]"
-      },
-      {
-        "repo": "open-free-llm-api/awesome-freellm-apis",
-        "sha": "d072eed",
-        "date": "2026-12-27T10:37:58Z",
-        "message": "chore: sync README from freellm.net data [skip ci]"
       }
     ]
   },
   "links": {
     "ok": true,
-    "checked": 48,
-    "ok_count": 45,
+    "checked": 54,
+    "ok_count": 51,
     "broken": [],
     "blocked": [
       {

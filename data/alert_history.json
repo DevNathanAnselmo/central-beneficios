@@ -95,6 +95,18 @@
       "id": "voyage-ai-200m-free-tokens",
       "event": "tier_s_new",
       "sent_at": "2026-12-29T08:06:45-03:00"
+    },
+    {
+      "key": "epic-the-survivalists-dez2026::expiring_24h::2026-12-30",
+      "id": "epic-the-survivalists-dez2026",
+      "event": "expiring_24h",
+      "sent_at": "2026-12-29T14:05:12-03:00"
+    },
+    {
+      "key": "epic-the-survivalists-dez2026::tier_s_new",
+      "id": "epic-the-survivalists-dez2026",
+      "event": "suppressed_by_urgent",
+      "sent_at": "2026-12-29T14:05:12-03:00"
     }
   ]
 }

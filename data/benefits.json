@@ -3,31 +3,31 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-29T08:06:40-03:00",
-    "total_verified": 54,
-    "notes": "Patrulha matinal 29/12/2026 (08:00 BRT): reconfirmados Alien: Isolation (vence hoje às 13:00 BRT), OpenRouter (18 grátis), Kilo (19 grátis), Sybil (até 01/01), Google AI Plus Estudantes BR (até 31/12) e JetBrains Junie Lite (até 31/12); adicionados Voyage AI (200M tokens grátis por família), Kiro for Students (1.000 créditos/mês por 1 ano com universidades do Brasil), Kiro Free (50 créditos/mês + trial 500), Serper (2.500 consultas Google Search sem cartão), Brave Search API (US$ 5/mês recorrentes) e Vercel Holiday Bundle (US$ 10 no 1º mês por Pro + até US$ 100 Token Pass)."
+    "last_patrol_at": "2026-12-29T14:05:08-03:00",
+    "total_verified": 61,
+    "notes": "Patrulha da tarde 29/12/2026 (14:00 BRT): arquivado Alien: Isolation (expirou às 13:00 BRT); adicionados The Survivalists na Epic Games Store (grátis por 24h até 30/12 13:00 BRT), Devin Free with ChatGPT (US$ 200 Cloud credit por 30 dias até 03/01/2027), Apify Free (US$ 5/mês sem cartão), Devin Desktop Free (ex-Windsurf), Google Antigravity Free, Jina AI (10M tokens grátis), Baidu Qianfan (1M tokens x 17 modelos) e TRAE Free; reconfirmados OpenRouter (18 grátis), Kilo (19 grátis), Sybil, Google AI Plus Estudantes BR, JetBrains Junie Lite, Render e Vercel Holiday Bundle."
   },
   "benefits": [
     {
-      "id": "epic-alien-isolation-dez2026",
-      "name": "Alien: Isolation grátis na Epic Games Store",
+      "id": "epic-the-survivalists-dez2026",
+      "name": "The Survivalists grátis na Epic Games Store",
       "provider": "Epic Games Store",
       "category": "software-licenca",
       "tier": "S",
-      "tier_reason": "Jogo completo de survival horror (US$ 39,99) resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
+      "tier_reason": "Jogo completo pago de sobrevivência e aventura resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
       "status": "expirando",
-      "is_new_today": false,
+      "is_new_today": true,
       "in_collection": false,
-      "benefit_summary": "Resgate gratuito e definitivo do jogo Alien: Isolation na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
-      "verified_value": "US$ 39,99 (grátis por 24h)",
-      "expires_at": "2026-12-29T13:00:00-03:00",
-      "expires_label": "Até 29/12/2026 13:00 (Brasília)",
-      "conditions": "Resgate obrigatório antes de 29/12/2026 às 13:00 (Brasília) para manter o jogo base para sempre na biblioteca Epic Games.",
-      "official_url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
+      "benefit_summary": "Resgate gratuito e definitivo do jogo The Survivalists (Team17) na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
+      "verified_value": "Grátis por 24h (jogo completo)",
+      "expires_at": "2026-12-30T13:00:00-03:00",
+      "expires_label": "Até 30/12/2026 13:00 (Brasília)",
+      "conditions": "Resgate obrigatório antes de 30/12/2026 às 13:00 (Brasília) para manter o jogo base para sempre na biblioteca Epic Games.",
+      "official_url": "https://store.epicgames.com/pt-BR/p/the-survivalists-a43bfc",
       "sources": [
         {
-          "title": "Epic Games Store — Alien: Isolation",
-          "url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
+          "title": "Epic Games Store — The Survivalists",
+          "url": "https://store.epicgames.com/pt-BR/p/the-survivalists-a43bfc",
           "type": "oficial"
         },
         {
@@ -36,8 +36,8 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T08:06:40-03:00",
-      "first_seen_at": "2026-12-28T14:12:00-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
@@ -78,7 +78,7 @@
           "type": "comunidade"
         }
       ],
-      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "media",
       "alerts": {
@@ -441,7 +441,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
       "first_seen_at": "2026-12-27T15:55:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -478,7 +478,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
       "first_seen_at": "2026-12-28T20:07:58-03:00",
       "confidence": "alta",
       "alerts": {
@@ -488,6 +488,48 @@
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": "No modo Junie Lite, o código é enviado aos servidores da JetBrains sob os termos do JetBrains AI (para rodar localmente sem envio externo, há o modo Junie Local)."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "devin-chatgpt-200-cloud-credit",
+      "name": "Devin — US$ 200 em Cloud Credit (Free with ChatGPT)",
+      "provider": "Cognition (Devin)",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "US$ 200 em créditos no Devin Cloud (Linux) + Devin Bots por 30 dias sem cartão e sem cobrança automática ao expirar, mas exige vincular assinatura ChatGPT paga (Go, Plus, Pro ou Business) e GitHub.",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Promoção de fim de ano da Cognition: contas individuais Free do Devin recebem US$ 200 em créditos de nuvem (máquinas Linux padrão) por 30 dias e acesso a Devin Bots sem cartão, usando sua assinatura ChatGPT conectada para as chamadas aos modelos GPT.",
+      "verified_value": "US$ 200 em Devin Cloud (30 dias, sem cartão)",
+      "expires_at": "2027-01-03T23:59:59-03:00",
+      "expires_label": "Resgate até 03/01/2027 (uso por 30 dias)",
+      "conditions": "Resgate único em https://app.devin.ai/chatgpt até 03/01/2027 (sujeito à disponibilidade; horário exato de encerramento não especificado na doc). Exige conta GitHub e plano ChatGPT pago (Go, Plus, Pro ou Business habilitado pelo admin); ChatGPT Free não é elegível. Ao fim de 30 dias ou dos US$ 200, a conta permanece no plano Free sem cobrança.",
+      "official_url": "https://docs.devin.ai/admin/billing/chatgpt",
+      "sources": [
+        {
+          "title": "Devin Docs — Use Your ChatGPT Plan in Devin",
+          "url": "https://docs.devin.ai/admin/billing/chatgpt",
+          "type": "oficial"
+        },
+        {
+          "title": "Devin — Página oficial de preços",
+          "url": "https://devin.ai/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
       },
       "redeemed_at": null,
       "renewal_alert_at": null
@@ -529,6 +571,43 @@
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "nao_verificado",
         "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "apify-free-plan",
+      "name": "Apify — US$ 5/mês grátis para sempre (sem cartão)",
+      "provider": "Apify",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "Crédito mensal recorrente permanente de US$ 5/mês sem cartão de crédito e sem pay-as-you-go (zero risco de cobrança surpresa), útil para extração web e servidores MCP.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Free permanente (US$ 0/mês) com US$ 5 mensais em créditos de plataforma, acesso completo à Apify Store (Actors de raspagem, automação e MCP para agentes de IA) e suporte da comunidade.",
+      "verified_value": "US$ 5/mês grátis (US$ 0/mês)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Não exige cartão de crédito e não possui pay-as-you-go no plano Free (execuções param ao atingir o teto mensal de US$ 5).",
+      "official_url": "https://apify.com/pricing",
+      "sources": [
+        {
+          "title": "Apify — Página oficial de preços",
+          "url": "https://apify.com/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
         "privacy_note": null
       },
       "redeemed_at": null,
@@ -688,6 +767,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "devin-desktop-free",
+      "name": "Devin Desktop (ex-Windsurf) — Plano Free sem cartão",
+      "provider": "Cognition (Devin)",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "IDE/editor agêntico com Tab completions e edições inline ilimitados no plano gratuito sem cartão de crédito, além de cota leve para agentes.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano individual Free (US$ 0/mês) no Devin Desktop (antigo Windsurf) com Tab completions ilimitados, edições inline ilimitadas, modelo Free SWE e cota leve para agentes de código.",
+      "verified_value": "US$ 0/mês (Tab e inline ilimitados + cota leve)",
+      "expires_at": null,
+      "expires_label": "Permanente",
+      "conditions": "Não exige cartão de crédito. O plano Free possui disponibilidade limitada de modelos premium e cota leve para agentes (cotas numéricas exatas não publicadas na tabela de preços).",
+      "official_url": "https://devin.ai/pricing",
+      "sources": [
+        {
+          "title": "Devin — Plans and Pricing",
+          "url": "https://devin.ai/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "figma-education-free",
       "name": "Figma for Education — Plano Professional grátis",
       "provider": "Figma",
@@ -836,6 +952,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "google-antigravity-free",
+      "name": "Google Antigravity — Plano Individual grátis",
+      "provider": "Google",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "Acesso gratuito oficial no Brasil ao ecossistema Antigravity (app, mobile, CLI, extensões de IDE e Python SDK) com agentes em paralelo e tarefas agendadas, renovado semanalmente sem cartão.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Individual gratuito (US$ 0/mês) do Google Antigravity com acesso aos modelos Gemini Helium e Gemini Hydrogen, subagentes em paralelo, uso de navegador, controle remoto e tarefas agendadas com cota semanal.",
+      "verified_value": "US$ 0/mês (cota base semanal)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset semanal)",
+      "conditions": "Não exige assinatura paga nem cartão no plano Individual. Modelos de ponta (Gemini Neon, Carbon, Orchestrator e Claude) e recargas de 5 horas ficam restritos aos planos pagos Google AI Pro/Ultra ou Workspace.",
+      "official_url": "https://antigravity.google/pricing",
+      "sources": [
+        {
+          "title": "Google Antigravity — Pricing oficial",
+          "url": "https://antigravity.google/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "google-cloud-300-trial",
       "name": "Google Cloud — US$ 300 por 90 dias (sem cobrança auto)",
       "provider": "Google Cloud",
@@ -866,6 +1019,48 @@
         "auto_renew": "nao",
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "jina-ai-10m-free-tokens",
+      "name": "Jina AI — 10 milhões de tokens grátis (Reader/Embeddings/Rerank)",
+      "provider": "Jina AI (Elastic)",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "10 milhões de tokens iniciais gratuitos compartilhados entre Reader, Search, Embeddings e Reranker (além de r.jina.ai sem chave a 20 RPM), restrito a uso não comercial (CC-BY-NC).",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Chave gratuita de API da Jina AI (Toy experiment) com 10.000.000 de tokens compartilhados para Reader (500 RPM em r.jina.ai), Search (100 RPM em s.jina.ai), Embeddings e Reranker (100 RPM / 100k TPM).",
+      "verified_value": "10M tokens grátis + Reader sem chave (20 RPM)",
+      "expires_at": null,
+      "expires_label": "Até consumir os 10M tokens (Reader sem chave contínuo)",
+      "conditions": "Restrito exclusivamente a uso não comercial (CC-BY-NC). O endpoint r.jina.ai funciona sem conta e sem chave a 20 RPM; a chave gratuita com 10M tokens não possui renovação automática (recarga avulsa opcional a partir do plano pago).",
+      "official_url": "https://jina.ai/embeddings/",
+      "sources": [
+        {
+          "title": "Jina AI — Embeddings & Free API Key Pricing",
+          "url": "https://jina.ai/embeddings/",
+          "type": "oficial"
+        },
+        {
+          "title": "Jina AI — Reader API",
+          "url": "https://jina.ai/reader/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
         "new_user_only": "sim",
         "privacy_note": null
       },
@@ -932,7 +1127,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1248,7 +1443,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1475,7 +1670,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
       "first_seen_at": "2026-12-28T14:12:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1554,7 +1749,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
       "first_seen_at": "2026-12-29T08:06:40-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1598,6 +1793,43 @@
         "requires_card": "nao_verificado",
         "auto_renew": "sim",
         "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "baidu-qianfan-free-quota",
+      "name": "Baidu Qianfan — 1M tokens grátis por modelo (17 modelos, 3 meses)",
+      "provider": "Baidu AI Cloud",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Cota inicial alta (1 milhão de tokens em cada um de 17 modelos, incluindo DeepSeek-R1/V3.1, Kimi-K2, Qwen3 e ERNIE-4.5-Turbo), porém exige verificação real chinesa (实名认证) e vale só por 3 meses.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Ao ativar a plataforma Baidu Qianfan pela primeira vez, a conta recebe automaticamente 1.000.000 de tokens grátis em cada um de 17 modelos pré-configurados (ERNIE-4.5-Turbo, DeepSeek-R1/V3.1, Kimi-K2-Instruct, Qwen3-235B/Coder-480B, bge-large) por 3 meses.",
+      "verified_value": "1M tokens x 17 modelos (validade de 3 meses)",
+      "expires_at": null,
+      "expires_label": "3 meses após ativação na plataforma",
+      "conditions": "Válido apenas para inferência online em modelos pré-configurados (exclui chamadas Batch). Exige conta Baidu AI Cloud com verificação real chinesa (实名认证); funcionamento e cobrança pós-cota para contas fora da China não verificados.",
+      "official_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+      "sources": [
+        {
+          "title": "Baidu AI Cloud Docs — 新用户免费额度 (Qianfan)",
+          "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao_verificado",
+        "requires_id_kyc": "sim",
         "works_in_brazil": "nao_verificado",
         "new_user_only": "sim",
         "privacy_note": null
@@ -2090,6 +2322,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "trae-free-plan",
+      "name": "TRAE — Plano Free (5.000 autocompletions/mês + modo Auto)",
+      "provider": "TRAE (ByteDance)",
+      "category": "assinaturas-ia",
+      "tier": "B",
+      "tier_reason": "IDE gratuita com 5.000 autocompletions/mês e 2 tarefas em nuvem sem cartão, mas uso de chat/agentes no plano Free fica restrito ao modo Auto com cota limitada não quantificada.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Free (US$ 0/mês) do editor TRAE com até 5.000 autocompletions mensais, até 2 tarefas simultâneas em nuvem (TraeWork) e acesso limitado de chat/agentes no modo Auto.",
+      "verified_value": "US$ 0/mês · 5.000 autocompletions/mês",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Não exige cartão de crédito e não renova automaticamente. Escolha manual de modelos avançados e fila rápida exigem plano Pro (US$ 20/mês) ou superior.",
+      "official_url": "https://www.trae.ai/pricing",
+      "sources": [
+        {
+          "title": "TRAE — Pricing oficial",
+          "url": "https://www.trae.ai/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "Por padrão, interações de chat, prompts e trechos enviados podem ser usados para analytics e treinamento de modelos; é possível ativar o Privacy Mode nas configurações da conta."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "vultr-creditos-boas-vindas",
       "name": "Vultr — US$ 200 a US$ 300 em créditos (30 dias)",
       "provider": "Vultr",
@@ -2235,6 +2504,48 @@
       ],
       "last_verified_at": "2026-12-28T08:10:00-03:00",
       "first_seen_at": "2026-12-27T15:34:36-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "epic-alien-isolation-dez2026",
+      "name": "Alien: Isolation grátis na Epic Games Store",
+      "provider": "Epic Games Store",
+      "category": "software-licenca",
+      "tier": "S",
+      "tier_reason": "Jogo completo de survival horror (US$ 39,99) resgatado para sempre em janela de 24h, sem cartão e sem renovação automática.",
+      "status": "arquivado",
+      "is_new_today": false,
+      "in_collection": false,
+      "benefit_summary": "Resgate gratuito e definitivo do jogo Alien: Isolation na Epic Games Store durante a janela misteriosa de 24 horas de fim de ano.",
+      "verified_value": "US$ 39,99 (grátis por 24h)",
+      "expires_at": "2026-12-29T13:00:00-03:00",
+      "expires_label": "Até 29/12/2026 13:00 (Brasília)",
+      "conditions": "Resgate obrigatório antes de 29/12/2026 às 13:00 (Brasília) para manter o jogo base para sempre na biblioteca Epic Games.",
+      "official_url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
+      "sources": [
+        {
+          "title": "Epic Games Store — Alien: Isolation",
+          "url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
+          "type": "oficial"
+        },
+        {
+          "title": "Epic Games Store — Jogos Grátis (Brasil)",
+          "url": "https://store.epicgames.com/pt-BR/free-games",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "first_seen_at": "2026-12-28T14:12:00-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
