@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-29T01:36:48-03:00",
-  "source": "github-actions",
+  "collected_at": "2026-12-29T08:00:12-03:00",
+  "source": "antigravity",
   "openrouter": {
     "ok": true,
     "free_count": 18,
@@ -45,6 +45,12 @@
     "recent_commits": [
       {
         "repo": "open-free-llm-api/awesome-freellm-apis",
+        "sha": "14533d1",
+        "date": "2026-12-29T08:47:15Z",
+        "message": "docs: point top OpenLapwing link to GitHub repo"
+      },
+      {
+        "repo": "open-free-llm-api/awesome-freellm-apis",
         "sha": "6d97952",
         "date": "2026-12-28T12:09:16Z",
         "message": "chore: sync README from freellm.net data [skip ci]"
@@ -53,12 +59,6 @@
         "repo": "open-free-llm-api/awesome-freellm-apis",
         "sha": "d072eed",
         "date": "2026-12-27T10:37:58Z",
-        "message": "chore: sync README from freellm.net data [skip ci]"
-      },
-      {
-        "repo": "open-free-llm-api/awesome-freellm-apis",
-        "sha": "a06f7be",
-        "date": "2026-12-26T10:29:31Z",
         "message": "chore: sync README from freellm.net data [skip ci]"
       }
     ]

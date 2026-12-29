@@ -3,9 +3,9 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-28T20:07:58-03:00",
-    "total_verified": 48,
-    "notes": "Patrulha noturna 28/12/2026 (20:00 BRT): reconfirmados Alien: Isolation (24h até 29/12 13:00 BRT), Sybil, OpenRouter, Kilo, Google AI Plus Estudantes, Claude 2x e Render; adicionados Exa AI (US$ 10/mês + US$ 10 bônus sem cartão), Oracle Cloud Free Trial (US$ 300/30 dias sem cobrança automática), AMD AI Developer Program (US$ 100 GPU MI300X), Tavily (1k créditos/mês), Firecrawl (1k créditos/mês), JetBrains Junie Lite (grátis até 31/12/2026), ChatGPT Go via Nubank Brasil (1 a 12 meses) e Perplexity Pro via Vivo Valoriza (6 a 12 meses)."
+    "last_patrol_at": "2026-12-29T08:06:40-03:00",
+    "total_verified": 54,
+    "notes": "Patrulha matinal 29/12/2026 (08:00 BRT): reconfirmados Alien: Isolation (vence hoje às 13:00 BRT), OpenRouter (18 grátis), Kilo (19 grátis), Sybil (até 01/01), Google AI Plus Estudantes BR (até 31/12) e JetBrains Junie Lite (até 31/12); adicionados Voyage AI (200M tokens grátis por família), Kiro for Students (1.000 créditos/mês por 1 ano com universidades do Brasil), Kiro Free (50 créditos/mês + trial 500), Serper (2.500 consultas Google Search sem cartão), Brave Search API (US$ 5/mês recorrentes) e Vercel Holiday Bundle (US$ 10 no 1º mês por Pro + até US$ 100 Token Pass)."
   },
   "benefits": [
     {
@@ -36,7 +36,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
       "first_seen_at": "2026-12-28T14:12:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -78,7 +78,7 @@
           "type": "comunidade"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "media",
       "alerts": {
@@ -288,6 +288,53 @@
       "renewal_alert_at": null
     },
     {
+      "id": "voyage-ai-200m-free-tokens",
+      "name": "Voyage AI — 200 milhões de tokens grátis (Embeddings & Rerank)",
+      "provider": "Voyage AI (MongoDB)",
+      "category": "apis-ia",
+      "tier": "S",
+      "tier_reason": "Cota gratuita inicial excepcional de 200 milhões de tokens por conta em embeddings e rerankers de ponta (voyage-4-large, voyage-code-4, rerank-3) mais multimodal, sem prazo de expiração e sem renovação automática.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Toda conta recebe os primeiros 200 milhões de tokens grátis em modelos de embeddings (voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4, voyage-code-4) e rerankers (rerank-3, rerank-3-lite), 200M tokens de texto + 150B pixels em multimodal (voyage-multimodal-3.5/3) e 50M tokens em voyage-finance-2 e voyage-law-2.",
+      "verified_value": "200M tokens grátis por família (50M em finance/law)",
+      "expires_at": null,
+      "expires_label": "Até esgotar os tokens grátis (sem expiração divulgada)",
+      "conditions": "Créditos gratuitos não se aplicam à Batch API (que cobra com 33% de desconto desde a primeira chamada). A documentação oficial informa que adicionar método de pagamento destrava o Usage Tier 1 (2.000 RPM) e é necessário para solicitar opt-out de retenção/treinamento; exigência de cartão apenas para a cota inicial não foi explicitamente informada.",
+      "official_url": "https://docs.voyageai.com/docs/pricing",
+      "sources": [
+        {
+          "title": "Voyage AI Docs — Pricing",
+          "url": "https://docs.voyageai.com/docs/pricing",
+          "type": "oficial"
+        },
+        {
+          "title": "Voyage AI Docs — FAQ",
+          "url": "https://docs.voyageai.com/docs/faq",
+          "type": "oficial"
+        },
+        {
+          "title": "Voyage AI Docs — Rate Limits",
+          "url": "https://docs.voyageai.com/docs/rate-limits",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "first_seen_at": "2026-12-29T08:06:40-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": "Na FAQ oficial, para desativar o armazenamento e uso de entradas no treinamento futuro de modelos (retenção zero), é obrigatório ter método de pagamento cadastrado e perfil Admin."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "you-com-api-100-credits",
       "name": "You.com API — US$ 100 em créditos grátis (sem cartão)",
       "provider": "You.com",
@@ -394,7 +441,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
       "first_seen_at": "2026-12-27T15:55:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -431,7 +478,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
       "first_seen_at": "2026-12-28T20:07:58-03:00",
       "confidence": "alta",
       "alerts": {
@@ -885,7 +932,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -895,6 +942,95 @@
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": "Prompts e respostas podem ser registrados e usados por provedores terceiros (ex.: endpoints gratuitos de parceiros) para melhorar serviços. Não envie dados pessoais ou segredos."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "kiro-for-students-1-ano",
+      "name": "Kiro for Students — 1.000 créditos/mês grátis por 1 ano",
+      "provider": "Kiro (AWS)",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "Equivalente ao plano Kiro Pro (US$ 20/mês) grátis por 12 meses sem exigir cartão e sem renovação automática, com suporte oficial a várias universidades brasileiras via SheerID.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Estudantes universitários elegíveis recebem 1.000 créditos mensais gratuitos por 1 ano no Kiro (IDE, CLI e agentes), sem precisar de cartão; ao fim de 12 meses, a conta volta automaticamente aos limites do Kiro Free.",
+      "verified_value": "1.000 créditos/mês por 12 meses (US$ 0)",
+      "expires_at": null,
+      "expires_label": "12 meses após aprovação (créditos não acumulam)",
+      "conditions": "Exige ter 18+ anos, matrícula ativa em universidade elegível (inclui brasileiras como USP, UNICAMP, UNIFESP, IFSP, PUC-PR, PUC Minas, Insper, Inteli, Cruzeiro do Sul e UNIP) e verificação via SheerID com e-mail institucional. Fazer upgrade para plano pago encerra o benefício estudantil em definitivo.",
+      "official_url": "https://kiro.dev/students/",
+      "sources": [
+        {
+          "title": "Kiro — Kiro for Students",
+          "url": "https://kiro.dev/students/",
+          "type": "oficial"
+        },
+        {
+          "title": "Kiro — Student Terms and Conditions",
+          "url": "https://kiro.dev/students/terms/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "first_seen_at": "2026-12-29T08:06:40-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": "Usuários do Kiro Students seguem as regras do Free Tier: conteúdos podem ser usados para melhoria do serviço e treinamento salvo se o usuário ativar o opt-out nas configurações."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "kiro-free-tier",
+      "name": "Kiro — Plano Free (50 créditos/mês) + Trial Pro (500 créditos)",
+      "provider": "Kiro (AWS)",
+      "category": "assinaturas-ia",
+      "tier": "A",
+      "tier_reason": "IDE/CLI agêntica oficial da AWS com plano perpétuo de 50 créditos/mês sem cartão (inclui Claude Sonnet 4.5, Haiku 4.5 e modelos open-weight), além de bônus de 500 créditos no 1º upgrade Pro.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Kiro Free perpétuo com 50 créditos/mês para usar Claude Sonnet 4.5, Claude Haiku 4.5 e modelos open-weight. Adicionalmente, o 1º upgrade para Pro (US$ 20/mês) dá o restante do mês grátis + 500 créditos de teste válidos por 12 meses.",
+      "verified_value": "50 créditos/mês perpétuos (+ 500 créditos no 1º upgrade Pro)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal no plano Free)",
+      "conditions": "O plano Kiro Free não exige cartão nem renova automaticamente. Já o teste do plano Pro (restante do mês grátis + 500 créditos) exige cartão de crédito válido e passa a cobrar US$ 20/mês no dia 1º do mês seguinte se não cancelar ou voltar ao plano Free antes.",
+      "official_url": "https://kiro.dev/pricing/",
+      "sources": [
+        {
+          "title": "Kiro — Pricing",
+          "url": "https://kiro.dev/pricing/",
+          "type": "oficial"
+        },
+        {
+          "title": "Kiro Docs — Billing",
+          "url": "https://kiro.dev/docs/billing/",
+          "type": "oficial"
+        },
+        {
+          "title": "Kiro Docs — Data Protection",
+          "url": "https://kiro.dev/docs/privacy-and-security/data-protection/",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "first_seen_at": "2026-12-29T08:06:40-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "No Kiro Free e assinaturas individuais, prompts e código podem ser armazenados e usados para melhoria do serviço/treinamento (há opção de opt-out na documentação oficial)."
       },
       "redeemed_at": null,
       "renewal_alert_at": null
@@ -1112,7 +1248,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1238,6 +1374,48 @@
       "renewal_alert_at": null
     },
     {
+      "id": "serper-google-search-2500",
+      "name": "Serper — 2.500 consultas Google Search grátis (sem cartão)",
+      "provider": "Serper",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "2.500 consultas reais via API de busca do Google sem exigir cartão de crédito e sem renovação automática, útil para agentes e automações.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "API SERP rápida (Search, Images, News, Maps, Places, Scholar e Autocomplete) oferecendo 2.500 consultas gratuitas iniciais sem cartão de crédito.",
+      "verified_value": "2.500 consultas grátis (US$ 0)",
+      "expires_at": null,
+      "expires_label": "Até consumir as 2.500 consultas (validade não especificada)",
+      "conditions": "Não exige cartão de crédito e não renova automaticamente. Os Termos de Serviço proíbem manter mais de uma conta por pessoa/empresa.",
+      "official_url": "https://serper.dev/",
+      "sources": [
+        {
+          "title": "Serper — Página oficial",
+          "url": "https://serper.dev/",
+          "type": "oficial"
+        },
+        {
+          "title": "Serper — Terms of Service",
+          "url": "https://serper.dev/terms",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "first_seen_at": "2026-12-29T08:06:40-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "tavily-researcher-free",
       "name": "Tavily — 1.000 créditos/mês grátis para busca de agentes",
       "provider": "Tavily",
@@ -1349,6 +1527,48 @@
       "renewal_alert_at": null
     },
     {
+      "id": "vercel-holiday-bundle-2026",
+      "name": "Vercel Holiday Bundle — US$ 10 no 1º mês (Pro + US$ 100 Token Pass)",
+      "provider": "Vercel",
+      "category": "cupons-outros",
+      "tier": "B",
+      "tier_reason": "Pacote promocional forte (US$ 20 de infra Pro + até US$ 100 em tokens no AI Gateway + 1 domínio grátis por 1 ano), porém custa US$ 10 no 1º mês, exige cartão e renova a US$ 25/mês.",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Oferta de fim de ano da Vercel: 1º mês do Vercel Pro + Token Pass por US$ 10 totais, incluindo até US$ 100 em uso de modelos open-weight selecionados (Ergo 1.0, DeepSeek V4.1 Flash, GLM 5.4) no AI Gateway, US$ 20 de crédito Pro e 1 domínio elegível grátis por 1 ano.",
+      "verified_value": "US$ 10 no 1º mês (inclui US$ 20 Pro + até US$ 100 Token Pass + 1 domínio)",
+      "expires_at": "2027-01-04T04:59:59-03:00",
+      "expires_label": "Até 04/01/2027 04:59 (Brasília)",
+      "conditions": "Válido de 18/12/2026 13:30 PST até 03/01/2027 23:59 PST apenas para times novos tanto no Pro quanto no Token Pass. Após o 1º mês, renova automaticamente por US$ 25/mês (US$ 20 Pro + US$ 5 Token Pass) salvo cancelamento.",
+      "official_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "sources": [
+        {
+          "title": "Vercel Changelog — Holiday bundle: $10 for Pro and Token Pass",
+          "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+          "type": "oficial"
+        },
+        {
+          "title": "Vercel Docs — Token Pass",
+          "url": "https://vercel.com/docs/ai-gateway/token-pass",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "first_seen_at": "2026-12-29T08:06:40-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": "Os modelos em destaque do Token Pass rodam com política Zero Data Retention no AI Gateway, conforme a documentação da Vercel."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "alibaba-model-studio-free-quota",
       "name": "Alibaba Cloud Model Studio — 1M tokens por modelo (90 dias)",
       "provider": "Alibaba Cloud",
@@ -1381,6 +1601,53 @@
         "works_in_brazil": "nao_verificado",
         "new_user_only": "sim",
         "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "brave-search-api-free-5-mes",
+      "name": "Brave Search API — US$ 5/mês em créditos grátis todo mês",
+      "provider": "Brave",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "US$ 5 mensais recorrentes sem assinatura fixa (~1.000 buscas Web/LLM Context por mês), mas exige cartão de crédito obrigatório para ativar o plano.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Todos os planos pré-pagos da Brave Search API incluem automaticamente US$ 5 em créditos gratuitos todo mês (~1.000 chamadas em Search/LLM Context a US$ 5/1.000 req, ou ~10.000 em Autosuggest/Spellcheck).",
+      "verified_value": "US$ 5/mês em créditos (~1.000 buscas/mês)",
+      "expires_at": null,
+      "expires_label": "Permanente (crédito mensal automático)",
+      "conditions": "Embora o crédito de US$ 5/mês não cobre mensalidade, o Quickstart e o Privacy Notice oficiais exigem cadastrar cartão de crédito (via Stripe) para ativar um plano; também há opção de micropagamento x402 em USDC sem chave API.",
+      "official_url": "https://api-dashboard.search.brave.com/documentation/pricing",
+      "sources": [
+        {
+          "title": "Brave Search API — Pricing",
+          "url": "https://api-dashboard.search.brave.com/documentation/pricing",
+          "type": "oficial"
+        },
+        {
+          "title": "Brave Search API — Quickstart",
+          "url": "https://api-dashboard.search.brave.com/documentation/quickstart",
+          "type": "oficial"
+        },
+        {
+          "title": "Brave Search API — Privacy Notice",
+          "url": "https://api-dashboard.search.brave.com/documentation/resources/privacy-notice",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T08:06:40-03:00",
+      "first_seen_at": "2026-12-29T08:06:40-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "nao_verificado",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": "Consultas enviadas à API ficam retidas por até 90 dias para faturamento e diagnóstico técnico."
       },
       "redeemed_at": null,
       "renewal_alert_at": null
