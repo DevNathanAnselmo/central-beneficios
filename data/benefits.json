@@ -3,9 +3,9 @@
     "schema_version": 1,
     "timezone": "America/Sao_Paulo",
     "schedule_label": "08:00, 14:00 e 20:00 (Brasília)",
-    "last_patrol_at": "2026-12-29T14:05:08-03:00",
-    "total_verified": 61,
-    "notes": "Patrulha da tarde 29/12/2026 (14:00 BRT): arquivado Alien: Isolation (expirou às 13:00 BRT); adicionados The Survivalists na Epic Games Store (grátis por 24h até 30/12 13:00 BRT), Devin Free with ChatGPT (US$ 200 Cloud credit por 30 dias até 03/01/2027), Apify Free (US$ 5/mês sem cartão), Devin Desktop Free (ex-Windsurf), Google Antigravity Free, Jina AI (10M tokens grátis), Baidu Qianfan (1M tokens x 17 modelos) e TRAE Free; reconfirmados OpenRouter (18 grátis), Kilo (19 grátis), Sybil, Google AI Plus Estudantes BR, JetBrains Junie Lite, Render e Vercel Holiday Bundle."
+    "last_patrol_at": "2026-12-29T20:06:55-03:00",
+    "total_verified": 71,
+    "notes": "Patrulha da noite 29/12/2026 (20:00 BRT): 0 links quebrados nos sinais ao vivo; adicionados Calico grátis na Epic Games Store Mobile (até 31/12 13:00 BRT), Railway Free (US$ 5/mês + US$ 5 Trial sem cartão), Neon Serverless Postgres (100 projetos grátis), Hugging Face ZeroGPU (GPUs Blackwell até 96 GB), Vercel AI Gateway (US$ 5/mês), Tencent EdgeOne Free, Supabase Free, OpenAI API Data Sharing (até 1M–10M tokens/dia), Google AI Pro 6 meses com Samsung Galaxy no Brasil e Volcengine Ark (cota gratuita + modo seguro); reconfirmados The Survivalists na Epic (vence em <24h), OpenRouter (18 grátis), Kilo (19 grátis), Alibaba Model Studio, OVHcloud e Claude 2x Holiday."
   },
   "benefits": [
     {
@@ -36,8 +36,45 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
       "first_seen_at": "2026-12-29T14:05:08-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "epic-mobile-calico-dez2026",
+      "name": "Calico grátis na Epic Games Store Mobile (Android/iOS)",
+      "provider": "Epic Games Store",
+      "category": "software-licenca",
+      "tier": "S",
+      "tier_reason": "Jogo pago completo resgatado para sempre no celular (Android/iOS) sem cartão e sem renovação automática até 31/12/2026 às 13:00 (Brasília).",
+      "status": "expirando",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Resgate gratuito e definitivo do jogo Calico (Peachy Keen Games / Whitethorn Games) na versão mobile da Epic Games Store para Android e iOS.",
+      "verified_value": "Grátis por tempo limitado (jogo completo mobile)",
+      "expires_at": "2026-12-31T13:00:00-03:00",
+      "expires_label": "Até 31/12/2026 13:00 (Brasília)",
+      "conditions": "Resgate obrigatório até 31/12/2026 às 13:00 (Brasília) pelo aplicativo Epic Games Store no Android ou iOS (iOS restrito a regiões elegíveis da loja mobile; Android disponível globalmente).",
+      "official_url": "https://store.epicgames.com/pt-BR/mobile",
+      "sources": [
+        {
+          "title": "Epic Games Store — Mobile (Brasil)",
+          "url": "https://store.epicgames.com/pt-BR/mobile",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
@@ -1026,6 +1063,48 @@
       "renewal_alert_at": null
     },
     {
+      "id": "huggingface-zerogpu-spaces",
+      "name": "Hugging Face ZeroGPU — GPUs Blackwell até 96 GB grátis",
+      "provider": "Hugging Face",
+      "category": "gpu-nuvem",
+      "tier": "A",
+      "tier_reason": "Hospedagem gratuita de até 2 Spaces com GPUs NVIDIA RTX Pro 6000 Blackwell (48 GB ou 96 GB VRAM) sob demanda sem cartão e sem cobrança automática, limitada ao Gradio SDK e contas com >30 dias.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Contas pessoais gratuitas em situação regular podem hospedar até 2 Spaces ZeroGPU com alocação dinâmica de NVIDIA RTX Pro 6000 Blackwell (48 GB no tamanho large ou 96 GB no xlarge).",
+      "verified_value": "Até 2 Spaces GPU grátis (48–96 GB VRAM)",
+      "expires_at": null,
+      "expires_label": "Permanente (cota diária dinâmica)",
+      "conditions": "Exige conta gratuita com e-mail verificado e mais de 30 dias de criação. Compatível exclusivamente com o Gradio SDK; o modo xlarge (96 GB) consome 2x a cota diária.",
+      "official_url": "https://huggingface.co/docs/hub/spaces-zerogpu",
+      "sources": [
+        {
+          "title": "Hugging Face Docs — Spaces ZeroGPU",
+          "url": "https://huggingface.co/docs/hub/spaces-zerogpu",
+          "type": "oficial"
+        },
+        {
+          "title": "Hugging Face — Pricing oficial",
+          "url": "https://huggingface.co/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "jina-ai-10m-free-tokens",
       "name": "Jina AI — 10 milhões de tokens grátis (Reader/Embeddings/Rerank)",
       "provider": "Jina AI (Elastic)",
@@ -1127,7 +1206,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
       "first_seen_at": "2026-12-27T11:03:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1342,6 +1421,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "neon-postgres-free",
+      "name": "Neon Serverless Postgres — 100 projetos grátis (sem cartão)",
+      "provider": "Neon (Databricks)",
+      "category": "hospedagem-dominio",
+      "tier": "A",
+      "tier_reason": "Plano Free permanente sem limite de tempo e sem cartão de crédito, oferecendo até 100 projetos Postgres, 100 CU-hrs/mês por projeto, 5 GB de Object Storage e Managed Better Auth.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Free (US$ 0) com até 100 projetos Lakebase Postgres, 100 CU-hours/mês por projeto (até 2 CU / 8 GB RAM), 1 GB de storage e 5 GB de egresso por projeto, 5 GB de Object Storage, Managed Better Auth e Functions.",
+      "verified_value": "US$ 0 · 100 projetos Postgres · 100 CU-hrs/mês",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal)",
+      "conditions": "Não exige cartão de crédito e não possui prazo de validade.",
+      "official_url": "https://neon.com/pricing",
+      "sources": [
+        {
+          "title": "Neon — Página oficial de preços",
+          "url": "https://neon.com/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "nvidia-nim-free-api",
       "name": "NVIDIA NIM — Endpoints gratuitos",
       "provider": "NVIDIA",
@@ -1443,7 +1559,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-29T14:05:08-03:00",
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
       "first_seen_at": "2026-12-26T21:45:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1532,6 +1648,48 @@
       "renewal_alert_at": null
     },
     {
+      "id": "railway-free-plan",
+      "name": "Railway — US$ 5/mês grátis + US$ 5 Trial (sem cartão)",
+      "provider": "Railway",
+      "category": "hospedagem-dominio",
+      "tier": "A",
+      "tier_reason": "US$ 5 mensais recorrentes permanentes sem cartão de crédito e sem cobrança automática — os serviços param ao esgotar os US$ 5 — além de US$ 5 extras no Trial de 30 dias.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Free permanente com US$ 5/mês em uso de CPU, RAM, egresso e volumes (além de US$ 5 em créditos nos primeiros 30 dias do Trial) para hospedar containers, sites estáticos com banda ilimitada, Postgres, Redis, MySQL e MongoDB.",
+      "verified_value": "US$ 5/mês permanentes + US$ 5 Trial (30 dias)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal; Trial de 30 dias)",
+      "conditions": "Não exige cartão de crédito. Serviços em container dormem após 5 a 10 min sem tráfego de saída e acordam na próxima requisição (1 vCPU, 0,5 GB RAM, 0,5 GB volume). Ao acabar os US$ 5, o serviço para sem cobrança.",
+      "official_url": "https://docs.railway.com/pricing/free-plan",
+      "sources": [
+        {
+          "title": "Railway Docs — Free Plan",
+          "url": "https://docs.railway.com/pricing/free-plan",
+          "type": "oficial"
+        },
+        {
+          "title": "Railway — Pricing oficial",
+          "url": "https://railway.com/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "sambanova-cloud-free",
       "name": "SambaNova Cloud (Free Tier)",
       "provider": "SambaNova",
@@ -1611,6 +1769,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "supabase-free-plan",
+      "name": "Supabase — Plano Free (Postgres, Auth, Storage e Edge Functions)",
+      "provider": "Supabase",
+      "category": "hospedagem-dominio",
+      "tier": "A",
+      "tier_reason": "Backend completo gratuito permanente sem cartão (50.000 MAU, 500 MB Postgres, API ilimitada, 5 GB egress e 1 GB storage), com a limitação de pausar projetos após 1 semana sem uso.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano Free (US$ 0/mês) com até 2 projetos ativos simultâneos (pausados podem ser reativados), requisições de API ilimitadas, 50.000 usuários ativos/mês no Auth, 500 MB de banco Postgres, 5 GB de egress e 1 GB de file storage.",
+      "verified_value": "US$ 0/mês · 2 projetos · 50 mil MAU · 500 MB Postgres",
+      "expires_at": null,
+      "expires_label": "Permanente",
+      "conditions": "Não exige cartão de crédito. Projetos gratuitos são pausados automaticamente após 1 semana de inatividade (podendo ser despausados no painel).",
+      "official_url": "https://supabase.com/pricing",
+      "sources": [
+        {
+          "title": "Supabase — Pricing oficial",
+          "url": "https://supabase.com/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "tavily-researcher-free",
       "name": "Tavily — 1.000 créditos/mês grátis para busca de agentes",
       "provider": "Tavily",
@@ -1638,6 +1833,85 @@
       "confidence": "alta",
       "alerts": {
         "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "tencent-edgeone-free-plan",
+      "name": "Tencent EdgeOne — Plano Free CDN, WAF, DDoS e Edge Functions",
+      "provider": "Tencent Cloud",
+      "category": "hospedagem-dominio",
+      "tier": "A",
+      "tier_reason": "Plano Free permanente (US$ 0/mês) sem cartão de crédito e sem cobrança por excedente, com tráfego/requisições de segurança e Edge Function requests não medidos e SSL gratuito.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Plano gratuito sem cartão da Tencent EdgeOne com CDN, proteção DDoS básica, WAF, controle de acesso, SSL gratuito, requisições Edge Function e tráfego web não medidos, além da plataforma EdgeOne Makers/Pages para apps e agentes.",
+      "verified_value": "US$ 0/mês · CDN + WAF + Edge Functions sem cartão",
+      "expires_at": null,
+      "expires_label": "Permanente",
+      "conditions": "Não exige cartão de crédito. Destinado a sites e aplicações web padrão (HTML/JS/CSS); proibido para entrega de vídeo ou distribuição de arquivos grandes.",
+      "official_url": "https://edgeone.ai/pricing",
+      "sources": [
+        {
+          "title": "Tencent EdgeOne — Pricing oficial",
+          "url": "https://edgeone.ai/pricing",
+          "type": "oficial"
+        },
+        {
+          "title": "EdgeOne Makers — Documentação oficial",
+          "url": "https://pages.edgeone.ai/document/product-introduction",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao",
+        "auto_renew": "nao",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "nao",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "vercel-ai-gateway-free",
+      "name": "Vercel AI Gateway — US$ 5/mês grátis em créditos de API",
+      "provider": "Vercel",
+      "category": "apis-ia",
+      "tier": "A",
+      "tier_reason": "US$ 5 mensais incluídos em créditos no AI Gateway da Vercel sem markup e sem cobrança automática, porém restrito aos modelos elegíveis do Free tier e sujeito à verificação de cartão na conta.",
+      "status": "permanente",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Toda conta de time na Vercel inclui US$ 5/mês em créditos no Free tier do AI Gateway para chamar modelos elegíveis com taxa zero da plataforma (os créditos iniciam na primeira chamada).",
+      "verified_value": "US$ 5/mês em créditos (modelos Free tier)",
+      "expires_at": null,
+      "expires_label": "Permanente (reset mensal no Free tier)",
+      "conditions": "Requer adicionar cartão de crédito nas configurações de cobrança para verificação antifraude (erro 403 customer_verification_required se omitido). Se você comprar créditos pagos manualmente, o time migra para o plano pago e deixa de receber os US$ 5 mensais gratuitos.",
+      "official_url": "https://vercel.com/docs/ai-gateway/pricing",
+      "sources": [
+        {
+          "title": "Vercel Docs — AI Gateway Pricing",
+          "url": "https://vercel.com/docs/ai-gateway/pricing",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
         "auto_renew": "nao",
         "requires_id_kyc": "nao_verificado",
         "works_in_brazil": "nao_verificado",
@@ -1707,7 +1981,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T20:07:58-03:00",
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
       "first_seen_at": "2026-12-27T15:34:36-03:00",
       "confidence": "alta",
       "alerts": {
@@ -1764,6 +2038,48 @@
       "renewal_alert_at": null
     },
     {
+      "id": "google-ai-pro-samsung-brasil",
+      "name": "Google AI Pro — 6 meses grátis com Samsung Galaxy no Brasil",
+      "provider": "Google One / Samsung Brasil",
+      "category": "assinaturas-ia",
+      "tier": "B",
+      "tier_reason": "6 meses oficiais de Google AI Pro no Brasil (Gemini Neon, 5 TB no Google One, YouTube Premium Lite e limites ampliados no Antigravity), mas exige compra de aparelho Samsung Galaxy elegível, cartão e renova automaticamente.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Ação Compre e Ganhe oficial da Samsung Brasil com 6 meses gratuitos do plano Google AI Pro (Gemini Neon, Deep Research, Gemini no Workspace, 5 TB de armazenamento e limites ampliados no Google Antigravity) ao adquirir aparelhos Galaxy participantes.",
+      "verified_value": "6 meses grátis de Google AI Pro (5 TB + Gemini Neon)",
+      "expires_at": "2027-08-01T23:59:59-03:00",
+      "expires_label": "Compra e resgate até 01/08/2027 (Brasília)",
+      "conditions": "Válido no Brasil (+18 anos, 1 resgate por CPF/aparelho) para compras em revendedores autorizados dos modelos ativos na janela atual: Galaxy Z Fold8 Ultra/Fold8/Flip8, Galaxy S26 FE e Galaxy Tab S12+/S12 Ultra. Exige forma de pagamento no Google Payments e cobra automaticamente após 6 meses se não cancelar antes.",
+      "official_url": "https://www.samsung.com/br/offer/gemini-regulation/",
+      "sources": [
+        {
+          "title": "Samsung Brasil — Regulamento Google AI Pro",
+          "url": "https://www.samsung.com/br/offer/gemini-regulation/",
+          "type": "oficial"
+        },
+        {
+          "title": "Google One — Termos da Oferta SamsungAIPro",
+          "url": "https://one.google.com/offer/terms-and-conditions/SamsungAIPro",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "sim",
+        "new_user_only": "sim",
+        "privacy_note": null
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "alibaba-model-studio-free-quota",
       "name": "Alibaba Cloud Model Studio — 1M tokens por modelo (90 dias)",
       "provider": "Alibaba Cloud",
@@ -1786,7 +2102,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
       "first_seen_at": "2026-12-28T08:10:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -2196,6 +2512,43 @@
       "renewal_alert_at": null
     },
     {
+      "id": "openai-api-complimentary-tokens",
+      "name": "OpenAI API — Até 1M–10M tokens/dia grátis (Data Sharing)",
+      "provider": "OpenAI",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Cota diária oficial muito alta (até 1M tokens/dia em modelos flagship e 10M/dia em mini/nano para Tiers 3–5, ou 250K + 2,5M para Tiers 1–2), mas exige saldo positivo, compartilhamento de dados para treino e cobra integralmente chamadas que passem do teto.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Organizações elegíveis na OpenAI API que ativam o compartilhamento voluntário de prompts e respostas recebem cota diária gratuita de até 1M tokens/dia em modelos principais (ex.: gpt-6.1-sol, gpt-5.6-sol, o3, gpt-4o) e 10M tokens/dia em modelos mini/nano nos Tiers 3–5 (ou 250K e 2,5M nos Tiers 1–2).",
+      "verified_value": "250K–1M tokens/dia (flagship) + 2,5M–10M/dia (mini)",
+      "expires_at": null,
+      "expires_label": "Contínuo (reset diário 21:00 Brasília; aviso prévio de 30 dias se encerrar)",
+      "conditions": "Requer elegibilidade exibida em Data Sharing Settings, saldo positivo na conta da API e ativação pelo Org Owner. Exclui fine-tuned, evals e tool use. ATENÇÃO: qualquer requisição única que ultrapasse o teto diário é cobrada integralmente no saldo.",
+      "official_url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+      "sources": [
+        {
+          "title": "OpenAI Help Center — Sharing feedback, evaluation and fine-tuning data, and API inputs and outputs",
+          "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "sim",
+        "auto_renew": "sim",
+        "requires_id_kyc": "nao_verificado",
+        "works_in_brazil": "sim",
+        "new_user_only": "nao",
+        "privacy_note": "Exige compartilhar entradas e saídas da API com a OpenAI para avaliação e treinamento de modelos (incompatível com Zero Data Retention). Não envie dados sensíveis ou confidenciais."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
       "id": "ovhcloud-public-cloud-200",
       "name": "OVHcloud Public Cloud — US$ 200 em créditos (1 mês)",
       "provider": "OVHcloud",
@@ -2223,7 +2576,7 @@
           "type": "oficial"
         }
       ],
-      "last_verified_at": "2026-12-28T08:10:00-03:00",
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
       "first_seen_at": "2026-12-28T08:10:00-03:00",
       "confidence": "alta",
       "alerts": {
@@ -2354,6 +2707,43 @@
         "works_in_brazil": "nao_verificado",
         "new_user_only": "nao",
         "privacy_note": "Por padrão, interações de chat, prompts e trechos enviados podem ser usados para analytics e treinamento de modelos; é possível ativar o Privacy Mode nas configurações da conta."
+      },
+      "redeemed_at": null,
+      "renewal_alert_at": null
+    },
+    {
+      "id": "volcengine-ark-free-quota",
+      "name": "Volcengine Ark (火山方舟) — Cota gratuita + Modo Seguro",
+      "provider": "ByteDance Volcengine",
+      "category": "apis-ia",
+      "tier": "B",
+      "tier_reason": "Cota inicial gratuita de inferência online por modelo da ByteDance com Modo Experiência Segura (安心体验模式) que pausa ao acabar a cota sem cobrar surpresa, mas exige conta com verificação real chinesa (实名认证) para liberar serviços pós-cota e uso no Brasil não verificado.",
+      "status": "ativo",
+      "is_new_today": true,
+      "in_collection": false,
+      "benefit_summary": "Novos usuários na plataforma Volcano Ark recebem cota gratuita de inferência online por modelo (consultável no painel 开通管理) com proteção do Modo Experiência Segura (安心体验模式), que interrompe automaticamente as chamadas ao esgotar a cota.",
+      "verified_value": "Cota gratuita por modelo (exata exibida no painel)",
+      "expires_at": null,
+      "expires_label": "Até consumir a cota gratuita (conforme painel)",
+      "conditions": "Não cobre plugins, base de conhecimento nem chamadas Batch. Requer conta Volcengine e verificação de identidade real (实名认证) para habilitar o Modo Experiência Segura e demais ativações; valor exato por modelo varia no painel e disponibilidade no Brasil não verificada.",
+      "official_url": "https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh",
+      "sources": [
+        {
+          "title": "Volcengine Ark Docs — 免费推理额度 (Free Inference Quota)",
+          "url": "https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh",
+          "type": "oficial"
+        }
+      ],
+      "last_verified_at": "2026-12-29T20:06:55-03:00",
+      "first_seen_at": "2026-12-29T20:06:55-03:00",
+      "confidence": "alta",
+      "alerts": {
+        "requires_card": "nao_verificado",
+        "auto_renew": "nao",
+        "requires_id_kyc": "sim",
+        "works_in_brazil": "nao_verificado",
+        "new_user_only": "sim",
+        "privacy_note": null
       },
       "redeemed_at": null,
       "renewal_alert_at": null
