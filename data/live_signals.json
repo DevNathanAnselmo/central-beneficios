@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-28T20:00:12-03:00",
-  "source": "antigravity",
+  "collected_at": "2026-12-29T01:36:48-03:00",
+  "source": "github-actions",
   "openrouter": {
     "ok": true,
     "free_count": 18,
@@ -65,13 +65,19 @@
   },
   "links": {
     "ok": true,
-    "checked": 40,
-    "ok_count": 38,
+    "checked": 48,
+    "ok_count": 45,
     "broken": [],
     "blocked": [
       {
         "id": "epic-alien-isolation-dez2026",
         "url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
+        "status": 403,
+        "state": "blocked"
+      },
+      {
+        "id": "perplexity-pro-vivo-valoriza",
+        "url": "https://www.telefonica.com.br/o-que-fazemos/nossos-negocios/para-voce/inteligencia-artificial-clientes-vivo",
         "status": 403,
         "state": "blocked"
       },
